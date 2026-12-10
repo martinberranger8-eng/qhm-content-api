@@ -1,0 +1,14 @@
+name: Validation du catalogue
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  valider:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Valider le manifest et les fichiers
+        run: python3 validate.py
