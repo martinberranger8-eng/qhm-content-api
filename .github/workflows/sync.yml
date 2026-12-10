@@ -1,0 +1,29 @@
+name: Synchronisation depuis le site
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync-site
+  cancel-in-progress: false
+jobs:
+  synchroniser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recopier les données publiées du site
+        run: python3 sync_from_site.py
+      - name: Publier si le catalogue a changé
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "martinberranger8-eng"
+            git config user.email "martinberranger8-eng@users.noreply.github.com"
+            git add -A
+            git commit -m "Catalogue synchronisé depuis le site ($(date -u +%F)) [skip ci]"
+            git push
+            echo "Catalogue mis à jour depuis le site."
+          else
+            echo "Aucun changement côté site."
+          fi

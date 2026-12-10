@@ -21,7 +21,7 @@ def main() -> None:
     manifest = json.loads(manifest_path.read_text(encoding='utf-8'))
     assert manifest.get('schema') == 1, 'schema inattendu'
     version = manifest.get('version', '')
-    assert re.match(r'^\d{4}-\d{2}-\d{2}-[0-9a-f]{8}$', version), f'version invalide : {version}'
+    assert re.match(r'^(\d{4}-\d{2}-\d{2}|site-\d+)-[0-9a-f]{8}$', version), f'version invalide : {version}'
     assert manifest.get('site') == 'site', 'le champ site doit valoir "site"'
     exercices = manifest.get('exercices', [])
     variants = manifest.get('variants', [])
