@@ -1,13 +1,15 @@
 {
   "schema": 1,
-  "version": "site-1796892208-391b3491",
+  "version": "site-1797010350-c4c6cf6b",
   "site": "site",
   "exercices": [
     "2nd-calcul-fractionnaire",
     "2nd-d1-informations-chiffrees",
     "2nd-d2-statistiques-descriptives",
     "2nd-developpement",
+    "2nde-g1-vecteurs",
     "2nd-factorisation",
+    "2nd-g1-vecteurs",
     "2nd-n2-calcul-numerique-et-litteral",
     "2nd-puissances",
     "2nd-remediation-automatismes-2-2nde-1",

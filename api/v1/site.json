@@ -1,7 +1,7 @@
 {
-    "version": 1796892208,
+    "version": 1797010350,
     "videos": {
-        "maj": 1796889361,
+        "maj": 1797010350,
         "chapitres": [
             {
                 "niveau": "6e",
@@ -2364,6 +2364,48 @@
             },
             {
                 "niveau": "2nd",
+                "section": "",
+                "chapitre": "G1. Vecteurs",
+                "sousParties": [
+                    {
+                        "label": "Translation et vecteurs égaux",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Somme de vecteurs et relation de Chasles",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Produit d’un vecteur par un réel",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Coordonnées d’un vecteur",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Calculs avec les coordonnées",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Colinéarité et déterminant",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Résoudre des problèmes avec les vecteurs",
+                        "lien": "",
+                        "videos": []
+                    }
+                ]
+            },
+            {
+                "niveau": "2nd",
                 "section": "Automatismes",
                 "chapitre": "Calcul fractionnaire",
                 "sousParties": [
@@ -3339,6 +3381,48 @@
                         "videos": []
                     }
                 ]
+            },
+            {
+                "niveau": "2nde",
+                "section": "",
+                "chapitre": "G1. Vecteurs",
+                "sousParties": [
+                    {
+                        "label": "Translation et vecteurs égaux",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Somme de vecteurs et relation de Chasles",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Produit d’un vecteur par un réel",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Coordonnées d’un vecteur",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Calculs avec les coordonnées",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Colinéarité et déterminant",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Résoudre des problèmes avec les vecteurs",
+                        "lien": "",
+                        "videos": []
+                    }
+                ]
             }
         ]
     },
@@ -3517,6 +3601,54 @@
             ]
         },
         {
+            "fichier": "2nde-g1-vecteurs",
+            "niveau": "2nde",
+            "chapitre": "G1. Vecteurs",
+            "maj": 1797010299,
+            "nb": 43,
+            "nbCours": 28,
+            "nbPaliers": 43,
+            "nbAides": 43,
+            "nbR": 0,
+            "sousParties": [
+                {
+                    "label": "Translation et vecteurs égaux",
+                    "nb": 6,
+                    "cours": 6
+                },
+                {
+                    "label": "Somme de vecteurs et relation de Chasles",
+                    "nb": 7,
+                    "cours": 5
+                },
+                {
+                    "label": "Produit d’un vecteur par un réel",
+                    "nb": 6,
+                    "cours": 3
+                },
+                {
+                    "label": "Coordonnées d’un vecteur",
+                    "nb": 7,
+                    "cours": 4
+                },
+                {
+                    "label": "Calculs avec les coordonnées",
+                    "nb": 8,
+                    "cours": 4
+                },
+                {
+                    "label": "Colinéarité et déterminant",
+                    "nb": 6,
+                    "cours": 5
+                },
+                {
+                    "label": "Résoudre des problèmes avec les vecteurs",
+                    "nb": 3,
+                    "cours": 1
+                }
+            ]
+        },
+        {
             "fichier": "2nd-factorisation",
             "niveau": "2nd",
             "chapitre": "Factorisation",
@@ -3536,6 +3668,54 @@
                     "label": "Factoriser avec un facteur commun complexe",
                     "nb": 9,
                     "cours": 6
+                }
+            ]
+        },
+        {
+            "fichier": "2nd-g1-vecteurs",
+            "niveau": "2nd",
+            "chapitre": "G1. Vecteurs",
+            "maj": 1797010328,
+            "nb": 43,
+            "nbCours": 28,
+            "nbPaliers": 43,
+            "nbAides": 43,
+            "nbR": 0,
+            "sousParties": [
+                {
+                    "label": "Translation et vecteurs égaux",
+                    "nb": 6,
+                    "cours": 6
+                },
+                {
+                    "label": "Somme de vecteurs et relation de Chasles",
+                    "nb": 7,
+                    "cours": 5
+                },
+                {
+                    "label": "Produit d’un vecteur par un réel",
+                    "nb": 6,
+                    "cours": 3
+                },
+                {
+                    "label": "Coordonnées d’un vecteur",
+                    "nb": 7,
+                    "cours": 4
+                },
+                {
+                    "label": "Calculs avec les coordonnées",
+                    "nb": 8,
+                    "cours": 4
+                },
+                {
+                    "label": "Colinéarité et déterminant",
+                    "nb": 6,
+                    "cours": 5
+                },
+                {
+                    "label": "Résoudre des problèmes avec les vecteurs",
+                    "nb": 3,
+                    "cours": 1
                 }
             ]
         },
