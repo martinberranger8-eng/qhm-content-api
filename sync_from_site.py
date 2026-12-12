@@ -47,14 +47,25 @@ def write_if_changed(path: Path, data: bytes) -> bool:
 def main() -> None:
     (ROOT / 'exercices').mkdir(parents=True, exist_ok=True)
     (ROOT / 'variants').mkdir(parents=True, exist_ok=True)
+    changed = []
 
     site_raw = fetch('site.json')
     site = json.loads(site_raw)
+    # Annonce du bandeau « Quoi de neuf ? » et documents par chapitre : servis tels
+    # quels ; l'application les relit à chaque ouverture, sans dépendre du manifest.
+    for nom in ('annonce.json', 'documents.json'):
+        try:
+            raw = fetch(nom)
+            json.loads(raw)
+        except Exception as erreur:
+            print(nom, ': indisponible sur le site (', erreur, ') — conservé en l état.')
+        else:
+            if write_if_changed(ROOT / nom, raw):
+                changed.append(nom)
     files = [entry['fichier'] for entry in site['exercices']]
     assert len(set(files)) == len(files), 'doublons de fichiers dans site.json du site'
     assert files, 'site.json du site : aucun exercice'
 
-    changed = []
     if write_if_changed(ROOT / 'site.json', site_raw):
         changed.append('site.json')
 
