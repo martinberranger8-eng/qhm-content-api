@@ -23,7 +23,11 @@ REQUIRED_STRINGS = ('sousPartie', 'type', 'enonce', 'reponse', 'choix', 'correct
 
 
 def fetch(name: str) -> bytes:
-    request = urllib.request.Request(BASE + name, headers={'User-Agent': 'qhm-content-sync/1.0'})
+    return fetch_url(BASE + name)
+
+
+def fetch_url(url: str) -> bytes:
+    request = urllib.request.Request(url, headers={'User-Agent': 'qhm-content-sync/1.0'})
     with urllib.request.urlopen(request, timeout=90) as response:
         return response.read()
 
@@ -51,11 +55,13 @@ def main() -> None:
 
     site_raw = fetch('site.json')
     site = json.loads(site_raw)
-    # Annonce du bandeau « Quoi de neuf ? » et documents par chapitre : servis tels
-    # quels ; l'application les relit à chaque ouverture, sans dépendre du manifest.
-    for nom in ('annonce.json', 'documents.json'):
+    # Annonce du bandeau « Quoi de neuf ? » (publie/) et documents par chapitre
+    # (donnees/documents.json) : servis tels quels ; l'application les relit à
+    # chaque ouverture, sans dépendre du manifest.
+    sources = [('annonce.json', BASE), ('documents.json', 'https://lequartheuremaths.fr/donnees/documents.json')]
+    for nom, url_base in sources:
         try:
-            raw = fetch(nom)
+            raw = fetch_url(url_base + nom)
             json.loads(raw)
         except Exception as erreur:
             print(nom, ': indisponible sur le site (', erreur, ') — conservé en l état.')
