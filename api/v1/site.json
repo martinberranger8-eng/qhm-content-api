@@ -1,7 +1,7 @@
 {
-    "version": 1797010350,
+    "version": 1797150193,
     "videos": {
-        "maj": 1797010350,
+        "maj": 1797150193,
         "chapitres": [
             {
                 "niveau": "6e",
@@ -1735,17 +1735,24 @@
                     {
                         "label": "Simplifier des fractions",
                         "lien": "",
-                        "videos": []
+                        "videos": [
+                            "https://youtu.be/Rt1Vby_jojU"
+                        ]
                     },
                     {
                         "label": "Réduire des fractions au même dénominateur",
                         "lien": "",
-                        "videos": []
+                        "videos": [
+                            "https://youtu.be/wst4XPg7e9k"
+                        ]
                     },
                     {
                         "label": "Comparer des fractions",
                         "lien": "",
-                        "videos": []
+                        "videos": [
+                            "https://youtu.be/qZ9FB9Jh1PM",
+                            "https://youtu.be/9m_6UTRvUkE"
+                        ]
                     },
                     {
                         "label": "Additionner et soustraire des fractions",
@@ -1794,7 +1801,10 @@
                     {
                         "label": "Utiliser la notion de puissance",
                         "lien": "",
-                        "videos": []
+                        "videos": [
+                            "https://youtu.be/bUJcBoQ_ul0",
+                            "https://youtu.be/4KJtp15CXr4"
+                        ]
                     },
                     {
                         "label": "Utiliser la notion de puissance de 10",
@@ -1938,7 +1948,9 @@
                     {
                         "label": "Démontrer qu'un triangle est rectangle ou non",
                         "lien": "",
-                        "videos": []
+                        "videos": [
+                            "https://youtu.be/1st70IlIZ2Q"
+                        ]
                     },
                     {
                         "label": "Résoudre des problèmes",
@@ -2957,7 +2969,11 @@
                     {
                         "label": "Utiliser les puissances d’exposants positifs ou négatifs",
                         "lien": "",
-                        "videos": []
+                        "videos": [
+                            "https://youtu.be/bUJcBoQ_ul0",
+                            "https://youtu.be/4KJtp15CXr4",
+                            "https://youtu.be/4XUFCEB9iSA"
+                        ]
                     },
                     {
                         "label": "Utiliser les puissances de 10 et la notation scientifique",
