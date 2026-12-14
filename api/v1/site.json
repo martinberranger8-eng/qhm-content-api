@@ -1,7 +1,7 @@
 {
-    "version": 1797150193,
+    "version": 1797188847,
     "videos": {
-        "maj": 1797150193,
+        "maj": 1797188847,
         "chapitres": [
             {
                 "niveau": "6e",
@@ -966,7 +966,8 @@
                         "lien": "",
                         "videos": [
                             "https://youtu.be/DiZiAMTX6i0",
-                            "https://youtu.be/3p_pHYXUZb4"
+                            "https://youtu.be/3p_pHYXUZb4",
+                            "https://youtu.be/wC9f_OWNpm8"
                         ]
                     },
                     {
@@ -1757,7 +1758,11 @@
                     {
                         "label": "Additionner et soustraire des fractions",
                         "lien": "",
-                        "videos": []
+                        "videos": [
+                            "https://youtu.be/DiZiAMTX6i0",
+                            "https://youtu.be/3p_pHYXUZb4",
+                            "https://youtu.be/wC9f_OWNpm8"
+                        ]
                     },
                     {
                         "label": "Résoudre des problèmes",
