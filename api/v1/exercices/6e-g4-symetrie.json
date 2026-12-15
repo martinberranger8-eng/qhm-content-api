@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "G4. Symétrie",
- "maj": 1796053831,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Utiliser la définition de la symétrie axiale",
@@ -474,7 +474,7 @@
    "reponse": "Sinon, les arcs de centre A et de centre B ne se coupent pas.",
    "tolerance": "",
    "unite": "",
-   "choix": "Sinon, les arcs de centre A et de centre B ne se coupent pas. | Sinon, la médiatrice serait trop courte. | Sinon, le compas glisse. | Ce n’est pas obligatoire.",
+   "choix": "Sinon, la médiatrice serait trop courte. | Sinon, le compas glisse. | Sinon, les arcs de centre A et de centre B ne se coupent pas. | Ce n’est pas obligatoire.",
    "correction": "Les arcs de centre A ne dépassent pas l’écartement choisi.\nS’il est plus petit que la moitié de AB, ils n’atteignent pas les arcs de centre B.",
    "image": "",
    "variables": "",

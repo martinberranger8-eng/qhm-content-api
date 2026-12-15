@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "N7. Équations",
- "maj": 1796219921,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Tester une égalité",
@@ -186,7 +186,7 @@
    "reponse": "divise les deux membres par {a}",
    "tolerance": "",
    "unite": "",
-   "choix": "divise les deux membres par {a} | soustrait {a} aux deux membres | divise les deux membres par −{b} | multiplie les deux membres par {a}",
+   "choix": "soustrait {a} aux deux membres | divise les deux membres par −{b} | divise les deux membres par {a} | multiplie les deux membres par {a}",
    "correction": "${a}x$ signifie {a} × x : pour isoler x, on divise les deux membres par {a}.\n$\\dfrac{{a}x}{{a}} = \\dfrac{-{b}}{{a}}$, donc $x = \\dfrac{-{b}}{{a}}$.",
    "image": "",
    "variables": "a=2..9 ; b=2..30",
@@ -346,7 +346,7 @@
    "reponse": "Soustraire 3x aux deux membres",
    "tolerance": "",
    "unite": "",
-   "choix": "Soustraire 3x aux deux membres | Diviser par 7 | Ajouter 3x aux deux membres | Soustraire 7x au membre de gauche seulement",
+   "choix": "Diviser par 7 | Ajouter 3x aux deux membres | Soustraire 7x au membre de gauche seulement | Soustraire 3x aux deux membres",
    "correction": "7x − 4 − 3x = 3x + 8 − 3x\n4x − 4 = 8",
    "image": "",
    "variables": "",
@@ -394,7 +394,7 @@
    "reponse": "$3x + {a} = {3*s+a}$",
    "tolerance": "",
    "unite": "",
-   "choix": "$3x + {a} = {3*s+a}$ | $3(x + {a}) = {3*s+a}$ | $x + {a} = 3 \\times {3*s+a}$ | $3x = {3*s+a} + {a}$",
+   "choix": "$3(x + {a}) = {3*s+a}$ | $3x + {a} = {3*s+a}$ | $x + {a} = 3 \\times {3*s+a}$ | $3x = {3*s+a} + {a}$",
    "correction": "Soit x le nombre.\nLe triple de x est 3x.\nAugmenté de {a} : $3x + {a}$.\nEst égal à {3*s+a} : $3x + {a} = {3*s+a}$.\n$3(x + {a})$ serait « le triple de la somme de x et de {a} ».",
    "image": "",
    "variables": "a=2..15 ; s=2..15",

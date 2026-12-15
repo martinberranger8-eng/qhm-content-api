@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "D2. Probabilités",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Aborder la notion des probabilités",
@@ -250,7 +250,7 @@
    "reponse": "peu probable",
    "tolerance": "",
    "unite": "",
-   "choix": "peu probable | probable | certain | impossible",
+   "choix": "probable | peu probable | certain | impossible",
    "correction": "2 billes rouges sur 10.\nC’est moins d’une chance sur deux : peu probable.",
    "image": "",
    "variables": "",
@@ -490,7 +490,7 @@
    "reponse": "9, dont 3 rouges",
    "tolerance": "",
    "unite": "",
-   "choix": "9, dont 3 rouges | 10, dont 4 rouges | 9, dont 4 rouges | 10, dont 3 rouges",
+   "choix": "10, dont 4 rouges | 9, dont 4 rouges | 9, dont 3 rouges | 10, dont 3 rouges",
    "correction": "On a retiré une boule rouge.\nIl reste 9 boules, dont 3 rouges.",
    "image": "",
    "variables": "",

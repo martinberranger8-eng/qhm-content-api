@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "D3. Proportionnalité",
- "maj": 1796204423,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Reconnaitre une situation de proportionnalité",
@@ -314,7 +314,7 @@
    "reponse": "Graphique A",
    "tolerance": "",
    "unite": "",
-   "choix": "Graphique A | Graphique B | Graphique C",
+   "choix": "Graphique B | Graphique A | Graphique C",
    "correction": "• A : les points (1 ; 2), (2 ; 4), (3 ; 6), (4 ; 8) sont alignés avec l’origine : on multiplie toujours par 2.\n⠀\n• B : les points sont alignés, mais pas avec l’origine (1 → 3 mais 2 → 4).\n⠀\n• C : les points ne sont pas alignés.",
    "image": "6e-d3-graphiques.png",
    "variables": "",
@@ -426,7 +426,7 @@
    "reponse": "{n*e} m",
    "tolerance": "",
    "unite": "",
-   "choix": "{n*e} m | {n+e} m | {e} m | {n*e/10} m",
+   "choix": "{n+e} m | {e} m | {n*e} m | {n*e/10} m",
    "correction": "{n} cm, c’est {n} fois 1 cm : {n} × {e} = {n*e} m.",
    "image": "",
    "variables": "e=100|150|200|250|300|500 ; n=2..9",

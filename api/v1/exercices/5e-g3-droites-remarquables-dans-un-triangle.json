@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "G3. Droites remarquables dans un triangle",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Connaître les médiatrices d'un triangle",
@@ -10,7 +10,7 @@
    "reponse": "médiatrices",
    "tolerance": "",
    "unite": "",
-   "choix": "médiatrices | hauteurs | médianes | côtés",
+   "choix": "hauteurs | médiatrices | médianes | côtés",
    "correction": "Le centre du cercle circonscrit est à la même distance des trois sommets.\nIl est donc sur la médiatrice de chaque côté : c’est le point de concours des médiatrices.",
    "image": "",
    "variables": "",
@@ -298,7 +298,7 @@
    "reponse": "par le milieu du côté opposé",
    "tolerance": "",
    "unite": "",
-   "choix": "par le milieu du côté opposé | perpendiculairement au côté opposé | par le milieu d’un côté voisin | parallèlement au côté opposé",
+   "choix": "perpendiculairement au côté opposé | par le milieu d’un côté voisin | parallèlement au côté opposé | par le milieu du côté opposé",
    "correction": "Une médiane relie un sommet au milieu du côté opposé.\nLa droite perpendiculaire au côté opposé, c’est la hauteur.",
    "image": "",
    "variables": "",

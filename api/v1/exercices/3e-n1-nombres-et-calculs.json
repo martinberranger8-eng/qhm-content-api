@@ -1,7 +1,7 @@
 {
  "niveau": "3e",
  "chapitre": "N1. Nombres et calculs",
- "maj": 1796053843,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Calculer avec des fractions et respecter les priorités",
@@ -43,7 +43,7 @@
    "tolerance": "",
    "unite": "",
    "choix": "Pour additionner deux fractions, on additionne les numérateurs et les dénominateurs. | Pour multiplier deux fractions, on multiplie les numérateurs et les dénominateurs. | Diviser par une fraction, c’est multiplier par son inverse. | La multiplication est prioritaire sur l’addition.",
-   "correction": "C’est la première phrase qui est fausse.\nPour additionner, on écrit les deux fractions avec le même dénominateur, puis on additionne seulement les numérateurs.\nPar exemple $\\dfrac{1}{2}$ + $\\dfrac{1}{2}$ = $\\dfrac{2}{2}$ = 1, et non $\\dfrac{2}{4}$.",
+   "correction": "C’est la phrase sur l’addition qui est fausse.\nPour additionner, on écrit les deux fractions avec le même dénominateur, puis on additionne seulement les numérateurs.\nPar exemple $\\dfrac{1}{2}$ + $\\dfrac{1}{2}$ = $\\dfrac{2}{2}$ = 1, et non $\\dfrac{2}{4}$.",
    "image": "",
    "variables": "",
    "figure": "",
@@ -506,7 +506,7 @@
    "reponse": "{r}",
    "tolerance": "",
    "unite": "",
-   "choix": "{r} | {r-0.1} | {r+0.1} | {n/2}",
+   "choix": "{r-0.1} | {r} | {r+0.1} | {n/2}",
    "correction": "La calculatrice donne √{n} ≈ {z}… Le chiffre des centièmes est {c} : √{n} ≈ {r} au dixième.",
    "image": "",
    "variables": "k=0..7 ; n=(41)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-5040)+(11)*(k-0)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(720)+(43)*(k-0)*(k-1)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-240)+(19)*(k-0)*(k-1)*(k-2)*(k-4)*(k-5)*(k-6)*(k-7)/(144)+(17)*(k-0)*(k-1)*(k-2)*(k-3)*(k-5)*(k-6)*(k-7)/(-144)+(13)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-6)*(k-7)/(240)+(31)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-7)/(-720)+(37)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)/(5040) ; z=(6.403)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-5040)+(3.316)*(k-0)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(720)+(6.557)*(k-0)*(k-1)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-240)+(4.358)*(k-0)*(k-1)*(k-2)*(k-4)*(k-5)*(k-6)*(k-7)/(144)+(4.123)*(k-0)*(k-1)*(k-2)*(k-3)*(k-5)*(k-6)*(k-7)/(-144)+(3.605)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-6)*(k-7)/(240)+(5.567)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-7)/(-720)+(6.082)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)/(5040) ; r=(6.4)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-5040)+(3.3)*(k-0)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(720)+(6.6)*(k-0)*(k-1)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-240)+(4.4)*(k-0)*(k-1)*(k-2)*(k-4)*(k-5)*(k-6)*(k-7)/(144)+(4.1)*(k-0)*(k-1)*(k-2)*(k-3)*(k-5)*(k-6)*(k-7)/(-144)+(3.6)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-6)*(k-7)/(240)+(5.6)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-7)/(-720)+(6.1)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)/(5040) ; c=(0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-5040)+(1)*(k-0)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(720)+(5)*(k-0)*(k-1)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-240)+(5)*(k-0)*(k-1)*(k-2)*(k-4)*(k-5)*(k-6)*(k-7)/(144)+(2)*(k-0)*(k-1)*(k-2)*(k-3)*(k-5)*(k-6)*(k-7)/(-144)+(0)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-6)*(k-7)/(240)+(6)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-7)/(-720)+(8)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)/(5040)",

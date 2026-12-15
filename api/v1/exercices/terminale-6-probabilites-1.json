@@ -1,7 +1,7 @@
 {
  "niveau": "Terminale",
  "chapitre": "6. Probabilités 1",
- "maj": 1796637095,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Probabilités conditionnelles et arbres pondérés",
@@ -218,7 +218,7 @@
    "reponse": "Tirer une boule dans une urne, la garder, puis tirer une deuxième boule.",
    "tolerance": "",
    "unite": "",
-   "choix": "Tirer une boule dans une urne, la garder, puis tirer une deuxième boule. | Lancer un dé, puis lancer une pièce. | Tirer une boule dans une urne, la remettre, puis tirer une deuxième boule. | Faire tourner deux fois la même roue de loterie.",
+   "choix": "Lancer un dé, puis lancer une pièce. | Tirer une boule dans une urne, la garder, puis tirer une deuxième boule. | Tirer une boule dans une urne, la remettre, puis tirer une deuxième boule. | Faire tourner deux fois la même roue de loterie.",
    "correction": "Si on garde la première boule, l’urne n’a plus la même composition au deuxième tirage.\nLes probabilités changent : les épreuves ne sont pas indépendantes.",
    "image": "",
    "variables": "",

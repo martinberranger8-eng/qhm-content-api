@@ -1,7 +1,7 @@
 {
  "niveau": "2nde",
  "chapitre": "G1. Vecteurs",
- "maj": 1797010299,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Translation et vecteurs égaux",
@@ -122,7 +122,7 @@
    "reponse": "[[forme 1]]ABDC est un parallélogramme[[forme 2]]MNQP est un parallélogramme[[forme 3]]RSUT est un parallélogramme[[forme 4]]EFHG est un parallélogramme[[/forme]]",
    "tolerance": "",
    "unite": "",
-   "choix": "[[forme 1]]ABDC est un parallélogramme[[forme 2]]MNQP est un parallélogramme[[forme 3]]RSUT est un parallélogramme[[forme 4]]EFHG est un parallélogramme[[/forme]] | [[forme 1]]ABCD est un parallélogramme[[forme 2]]MNPQ est un parallélogramme[[forme 3]]RSTU est un parallélogramme[[forme 4]]EFGH est un parallélogramme[[/forme]] | [[forme 1]]les segments [AC] et [BD] ont le même milieu[[forme 2]]les segments [MP] et [NQ] ont le même milieu[[forme 3]]les segments [RT] et [SU] ont le même milieu[[forme 4]]les segments [EG] et [FH] ont le même milieu[[/forme]] | [[forme 1]]les longueurs AB et CD sont égales, sans plus[[forme 2]]les longueurs MN et PQ sont égales, sans plus[[forme 3]]les longueurs RS et TU sont égales, sans plus[[forme 4]]les longueurs EF et GH sont égales, sans plus[[/forme]]",
+   "choix": "[[forme 1]]ABCD est un parallélogramme[[forme 2]]MNPQ est un parallélogramme[[forme 3]]RSTU est un parallélogramme[[forme 4]]EFGH est un parallélogramme[[/forme]] | [[forme 1]]ABDC est un parallélogramme[[forme 2]]MNQP est un parallélogramme[[forme 3]]RSUT est un parallélogramme[[forme 4]]EFHG est un parallélogramme[[/forme]] | [[forme 1]]les segments [AC] et [BD] ont le même milieu[[forme 2]]les segments [MP] et [NQ] ont le même milieu[[forme 3]]les segments [RT] et [SU] ont le même milieu[[forme 4]]les segments [EG] et [FH] ont le même milieu[[/forme]] | [[forme 1]]les longueurs AB et CD sont égales, sans plus[[forme 2]]les longueurs MN et PQ sont égales, sans plus[[forme 3]]les longueurs RS et TU sont égales, sans plus[[forme 4]]les longueurs EF et GH sont égales, sans plus[[/forme]]",
    "correction": "[[forme 1]]On lit A → B, puis on revient par D → C : ABDC est un parallélogramme.\nCe sont [AD] et [BC] qui ont le même milieu.\nDes longueurs égales ne suffisent pas : il faut aussi même direction et même sens.[[forme 2]]On lit M → N, puis on revient par Q → P : MNQP est un parallélogramme.\nCe sont [MQ] et [NP] qui ont le même milieu.\nDes longueurs égales ne suffisent pas : il faut aussi même direction et même sens.[[forme 3]]On lit R → S, puis on revient par U → T : RSUT est un parallélogramme.\nCe sont [RU] et [ST] qui ont le même milieu.\nDes longueurs égales ne suffisent pas : il faut aussi même direction et même sens.[[forme 4]]On lit E → F, puis on revient par H → G : EFHG est un parallélogramme.\nCe sont [EH] et [FG] qui ont le même milieu.\nDes longueurs égales ne suffisent pas : il faut aussi même direction et même sens.[[/forme]]",
    "image": "",
    "variables": "forme=1..4",

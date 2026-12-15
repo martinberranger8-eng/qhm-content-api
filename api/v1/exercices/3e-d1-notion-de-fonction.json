@@ -1,7 +1,7 @@
 {
  "niveau": "3e",
  "chapitre": "D1. Notion de fonction",
- "maj": 1796053843,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Utiliser le vocabulaire des fonctions",
@@ -314,7 +314,7 @@
    "reponse": "$f({a}) = {b}$",
    "tolerance": "",
    "unite": "",
-   "choix": "$f({a}) = {b}$ | $f({b}) = {a}$ | $f(0) = {b}$ | $f({a}) = 0$",
+   "choix": "$f({b}) = {a}$ | $f({a}) = {b}$ | $f(0) = {b}$ | $f({a}) = 0$",
    "correction": "Abscisse {a}, ordonnée {b} : l’ordonnée est l’image de l’abscisse.\n$f({a}) = {b}$.",
    "image": "",
    "variables": "a=2..6 ; b=-7..-1",

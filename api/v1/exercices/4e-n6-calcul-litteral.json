@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "N6. Calcul littéral",
- "maj": 1796219921,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Développer une expression littérale",
@@ -170,7 +170,7 @@
    "reponse": "10 − 3x + 2",
    "tolerance": "",
    "unite": "",
-   "choix": "10 − 3x + 2 | 10 − 3x − 2 | 10 + 3x − 2 | 7x − 2",
+   "choix": "10 − 3x − 2 | 10 − 3x + 2 | 10 + 3x − 2 | 7x − 2",
    "correction": "On change les signes de 3x et de −2.\n10 − 3x + 2 = 12 − 3x",
    "image": "",
    "variables": "",
@@ -858,7 +858,7 @@
    "reponse": "de trouver un nombre qui donne deux résultats différents",
    "tolerance": "",
    "unite": "",
-   "choix": "de trouver un nombre qui donne deux résultats différents | de tester 3 nombres | d’écrire les programmes avec x | de faire un dessin",
+   "choix": "de tester 3 nombres | d’écrire les programmes avec x | de faire un dessin | de trouver un nombre qui donne deux résultats différents",
    "correction": "Un seul exemple où les résultats diffèrent suffit.\nC’est un contre-exemple.",
    "image": "",
    "variables": "",
@@ -1018,7 +1018,7 @@
    "reponse": "« ={a}*B1-{b} »",
    "tolerance": "",
    "unite": "",
-   "choix": "« ={a}*B1-{b} » | « ={a}B1-{b} » | « ={a}*x-{b} » | « {a}*B1-{b} »",
+   "choix": "« ={a}B1-{b} » | « ={a}*x-{b} » | « {a}*B1-{b} » | « ={a}*B1-{b} »",
    "correction": "La formule commence par =, on écrit le signe * pour ×, et B1 à la place de x.\n« ={a}*B1-{b} ».\n« ={a}B1-{b} » oublie le signe *, « ={a}*x-{b} » utilise x au lieu de la cellule, « {a}*B1-{b} » ne commence pas par =.",
    "image": "",
    "variables": "a=3..9 ; b=1..12",

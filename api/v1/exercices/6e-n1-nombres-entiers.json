@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "N1. Nombres entiers",
- "maj": 1796053831,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Écrire des nombres entiers",
@@ -10,7 +10,7 @@
    "reponse": "2 040 006",
    "tolerance": "",
    "unite": "",
-   "choix": "2 040 006 | 2 400 006 | 2 040 600 | 240 006 | 2 004 006",
+   "choix": "2 400 006 | 2 040 600 | 240 006 | 2 040 006 | 2 004 006",
    "correction": "On range le nombre dans le tableau de numération, classe par classe :\ndeux-millions → 2 dans la classe des millions (la classe la plus à gauche : pas de 0 devant) ;\nquarante-mille → 040 dans la classe des milliers (le 0 des centaines de mille est obligatoire) ;\nsix → 006 dans la classe des unités.\nLe nombre s’écrit donc 2 040 006.",
    "image": "",
    "variables": "",

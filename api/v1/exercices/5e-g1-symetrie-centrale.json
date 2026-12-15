@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "G1. Symétrie centrale",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Construire des symétriques dans un quadrillage",
@@ -474,7 +474,7 @@
    "reponse": "[EF]",
    "tolerance": "",
    "unite": "",
-   "choix": "[EF] | [FG] | [GH] | [EH]",
+   "choix": "[FG] | [GH] | [EH] | [EF]",
    "correction": "Le symétrique de [AB] est [EF], et la symétrie centrale conserve les longueurs : AB = EF.",
    "image": "5e-g1-figure-u.png",
    "variables": "",
@@ -794,7 +794,7 @@
    "reponse": "Un triangle équilatéral",
    "tolerance": "",
    "unite": "",
-   "choix": "Un triangle équilatéral | Un cercle | Un parallélogramme | Un segment",
+   "choix": "Un cercle | Un triangle équilatéral | Un parallélogramme | Un segment",
    "correction": "Après un demi-tour, un triangle a sa pointe dans l’autre sens.\nUn triangle n’a jamais de centre de symétrie.",
    "image": "",
    "variables": "",

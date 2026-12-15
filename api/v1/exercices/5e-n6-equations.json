@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "N6. Équations",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Notion d'équation",
@@ -138,7 +138,7 @@
    "reponse": "2x + 1",
    "tolerance": "",
    "unite": "",
-   "choix": "2x + 1 | 7 | x | 2x",
+   "choix": "7 | x | 2x | 2x + 1",
    "correction": "À droite du signe =, il y a 2x + 1.\nLe membre de gauche est 7.",
    "image": "",
    "variables": "",
@@ -186,7 +186,7 @@
    "reponse": "ajoute {a} aux deux membres",
    "tolerance": "",
    "unite": "",
-   "choix": "ajoute {a} aux deux membres | soustrait {a} aux deux membres | ajoute {a} seulement au membre de gauche | divise les deux membres par {a}",
+   "choix": "soustrait {a} aux deux membres | ajoute {a} aux deux membres | ajoute {a} seulement au membre de gauche | divise les deux membres par {a}",
    "correction": "On ajoute {a} aux deux membres :\nx − {a} + {a} = {b} + {a}\nx = {a+b}",
    "image": "",
    "variables": "a=4..15 ; b=5..30",
@@ -522,7 +522,7 @@
    "reponse": "{n} − x",
    "tolerance": "",
    "unite": "",
-   "choix": "{n} − x | {n} + x | {n}x | x − {n}",
+   "choix": "{n} + x | {n}x | x − {n} | {n} − x",
    "correction": "Il y a {n} livres en tout, dont x romans.\nLe nombre de BD est donc {n} − x.",
    "image": "",
    "variables": "n=40..120",

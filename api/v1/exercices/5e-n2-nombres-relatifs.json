@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "N2. Nombres relatifs",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Connaître le vocabulaire des nombres relatifs",
@@ -586,7 +586,7 @@
    "reponse": "Faux : −5 est plus loin de zéro, donc −5 < −2.",
    "tolerance": "",
    "unite": "",
-   "choix": "Faux : −5 est plus loin de zéro, donc −5 < −2. | Léo a raison. | Les deux nombres sont égaux. | On ne peut pas comparer des négatifs.",
+   "choix": "Léo a raison. | Les deux nombres sont égaux. | Faux : −5 est plus loin de zéro, donc −5 < −2. | On ne peut pas comparer des négatifs.",
    "correction": "Les deux nombres sont négatifs.\nLe plus petit est celui qui a la plus grande distance à zéro : −5 < −2.",
    "image": "",
    "variables": "",

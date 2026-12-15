@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "G7. Représentation de l’espace",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Identifier les différents solides",
@@ -458,7 +458,7 @@
    "reponse": "Le côté de 30 cm",
    "tolerance": "",
    "unite": "",
-   "choix": "Le côté de 30 cm | Le côté de 21 cm | Les deux | Aucun",
+   "choix": "Le côté de 21 cm | Le côté de 30 cm | Les deux | Aucun",
    "correction": "La hauteur est 21 cm.\nLe côté de 30 cm devient le périmètre de la base.",
    "image": "",
    "variables": "",

@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "G2. Angles",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Connaître le vocabulaire des angles",
@@ -202,7 +202,7 @@
    "reponse": "2",
    "tolerance": "",
    "unite": "",
-   "choix": "2 | 4 | 8 | 1",
+   "choix": "4 | 2 | 8 | 1",
    "correction": "Chaque angle mesure a ou 180 − a.\nIl y a deux mesures différentes.",
    "image": "",
    "variables": "",
@@ -426,7 +426,7 @@
    "reponse": "{180-a-b}°",
    "tolerance": "",
    "unite": "",
-   "choix": "{180-a-b}° | {180-a}° | {a+b}° | 180°",
+   "choix": "{180-a}° | {a+b}° | 180° | {180-a-b}°",
    "correction": "La somme des angles d’un triangle est de 180°.\n180° − ({a}° + {b}°) = 180° − {a+b}°\n= {180-a-b}°.",
    "image": "",
    "variables": "a=31..64 ; b=41..72",

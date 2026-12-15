@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "D1. Proportionnalité",
- "maj": 1796066229,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Quatrième proportionnelle",
@@ -74,7 +74,7 @@
    "reponse": "Non, les quotients sont différents.",
    "tolerance": "",
    "unite": "",
-   "choix": "Non, les quotients sont différents. | Oui, de coefficient {p/10}. | Oui, car les prix augmentent. | Oui, de coefficient {a}.",
+   "choix": "Oui, de coefficient {p/10}. | Oui, car les prix augmentent. | Oui, de coefficient {a}. | Non, les quotients sont différents.",
    "correction": "{a*p/10} ÷ {a} = {p/10}\nMais {b} × {p/10} = {b*p/10}, et non {b*p/10+1}.\nLes quotients sont différents : ce n’est pas proportionnel.",
    "image": "",
    "variables": "a=2..5 ; b=6..12 ; p=12|15|25|35|45",

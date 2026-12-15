@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "G2. Droites parallèles et perpendiculaires",
- "maj": 1796053831,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Définir la position relative de deux droites",
@@ -202,7 +202,7 @@
    "reponse": "Trace la droite perpendiculaire à (MN) passant par P.",
    "tolerance": "",
    "unite": "",
-   "choix": "Trace la droite perpendiculaire à (MN) passant par P. | Trace une droite perpendiculaire à (MN). | Trace une droite passant par P. | Trace une droite parallèle.",
+   "choix": "Trace une droite perpendiculaire à (MN). | Trace la droite perpendiculaire à (MN) passant par P. | Trace une droite passant par P. | Trace une droite parallèle.",
    "correction": "Une consigne complète donne la droite de départ, (MN), et le point de passage, P.\nIl n’y a qu’une seule droite perpendiculaire à (MN) qui passe par P.",
    "image": "",
    "variables": "",
@@ -234,7 +234,7 @@
    "reponse": "Je pose l’équerre sur (d), la règle contre l’équerre, puis je fais glisser l’équerre le long de la règle jusqu’à B.",
    "tolerance": "",
    "unite": "",
-   "choix": "Je pose l’équerre sur (d), la règle contre l’équerre, puis je fais glisser l’équerre le long de la règle jusqu’à B. | Je trace une droite passant par B « à vue », sans instrument. | Je trace la perpendiculaire à (d) passant par B, et c’est fini. | Je relie B à un point de (d) avec la règle.",
+   "choix": "Je trace une droite passant par B « à vue », sans instrument. | Je trace la perpendiculaire à (d) passant par B, et c’est fini. | Je relie B à un point de (d) avec la règle. | Je pose l’équerre sur (d), la règle contre l’équerre, puis je fais glisser l’équerre le long de la règle jusqu’à B.",
    "correction": "La méthode juste : l’équerre posée sur (d) et la règle contre l’équerre.\nEn faisant glisser l’équerre le long de la règle, le bord de l’équerre reste toujours parallèle à (d).\nTracer « à vue » n’est pas précis, la perpendiculaire à (d) coupe (d), et une droite qui relie B à un point de (d) coupe aussi (d).",
    "image": "",
    "variables": "",

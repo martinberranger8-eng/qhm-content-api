@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "G1. Distances et cercles",
- "maj": 1796053831,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Construire le milieu d'un segment",
@@ -362,7 +362,7 @@
    "reponse": "Au milieu de [NT]",
    "tolerance": "",
    "unite": "",
-   "choix": "Au milieu de [NT] | Sur le point N | Sur le point T | N’importe où sur [NT]",
+   "choix": "Sur le point N | Au milieu de [NT] | Sur le point T | N’importe où sur [NT]",
    "correction": "Le centre d’un cercle est le milieu de chacun de ses diamètres.\nOn place le milieu de [NT], on y pique le compas, et on l’écarte jusqu’à N (le rayon vaut NT ÷ 2).",
    "image": "",
    "variables": "",

@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "G5. Pyramides et cônes",
- "maj": 1796066229,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Utiliser le vocabulaire des cônes et des pyramides",
@@ -202,7 +202,7 @@
    "reponse": "En pointillés",
    "tolerance": "",
    "unite": "",
-   "choix": "En pointillés | En trait plein | En couleur | On ne la dessine pas",
+   "choix": "En trait plein | En pointillés | En couleur | On ne la dessine pas",
    "correction": "Une arête cachée est quand même dessinée, pour voir tout le solide.\nOn la trace en pointillés.",
    "image": "",
    "variables": "",

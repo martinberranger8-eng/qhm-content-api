@@ -1,7 +1,7 @@
 {
  "niveau": "Terminale",
  "chapitre": "4. Géométrie vectorielle dans l'espace",
- "maj": 1796054141,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Vecteurs de l'espace et combinaisons linéaires",
@@ -250,7 +250,7 @@
    "reponse": "Elle a tort : si ABCD est un carré, ces trois vecteurs sont coplanaires.",
    "tolerance": "",
    "unite": "",
-   "choix": "Elle a tort : si ABCD est un carré, ces trois vecteurs sont coplanaires. | Elle a raison : pour être coplanaires, deux d’entre eux doivent être colinéaires. | Elle a raison : trois vecteurs ne sont jamais coplanaires. | Elle a tort : trois vecteurs sont toujours coplanaires.",
+   "choix": "Elle a raison : pour être coplanaires, deux d’entre eux doivent être colinéaires. | Elle a tort : si ABCD est un carré, ces trois vecteurs sont coplanaires. | Elle a raison : trois vecteurs ne sont jamais coplanaires. | Elle a tort : trois vecteurs sont toujours coplanaires.",
    "correction": "Si ABCD est un carré, $\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{AD}$.\nLes trois vecteurs sont coplanaires, et pourtant aucun n’est colinéaire à un autre.\nLa réciproque « non colinéaires deux à deux, donc non coplanaires » est fausse.",
    "image": "",
    "variables": "",

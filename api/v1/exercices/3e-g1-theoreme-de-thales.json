@@ -1,7 +1,7 @@
 {
  "niveau": "3e",
  "chapitre": "G1. Théorème de Thalès",
- "maj": 1796053843,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Calculer une longueur avec le théorème de Thalès",
@@ -26,7 +26,7 @@
    "reponse": "$\\dfrac{AM}{AB}$ = $\\dfrac{MN}{BC}$",
    "tolerance": "",
    "unite": "",
-   "choix": "$\\dfrac{AM}{AB}$ = $\\dfrac{MN}{BC}$ | $\\dfrac{AM}{AB}$ = $\\dfrac{AC}{AN}$ | $\\dfrac{AM}{AC}$ = $\\dfrac{AN}{AB}$ | $\\dfrac{AB}{AM}$ = $\\dfrac{AN}{AC}$",
+   "choix": "$\\dfrac{AM}{AB}$ = $\\dfrac{AC}{AN}$ | $\\dfrac{AM}{AB}$ = $\\dfrac{MN}{BC}$ | $\\dfrac{AM}{AC}$ = $\\dfrac{AN}{AB}$ | $\\dfrac{AB}{AM}$ = $\\dfrac{AN}{AC}$",
    "correction": "Le petit triangle AMN est en haut, le grand ABC en bas, et on associe les côtés portés par la même droite.\n$\\dfrac{AM}{AB} = \\dfrac{AN}{AC}$\n$= \\dfrac{MN}{BC}$.",
    "image": "",
    "variables": "",

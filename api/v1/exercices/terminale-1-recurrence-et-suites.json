@@ -1,7 +1,7 @@
 {
  "niveau": "Terminale",
  "chapitre": "1. Récurrence et suites",
- "maj": 1796054141,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Raisonnement par récurrence",
@@ -138,7 +138,7 @@
    "reponse": "2ᵏ⁺¹ ≥ k + 2",
    "tolerance": "",
    "unite": "",
-   "choix": "2ᵏ⁺¹ ≥ k + 2 | 2ᵏ + 1 ≥ k + 2 | 2ᵏ⁺¹ ≥ k + 1 | 2ᵏ ≥ k + 2",
+   "choix": "2ᵏ + 1 ≥ k + 2 | 2ᵏ⁺¹ ≥ k + 1 | 2ᵏ ≥ k + 2 | 2ᵏ⁺¹ ≥ k + 2",
    "correction": "On remplace k par k + 1 des DEUX côtés : 2ᵏ⁺¹ ≥ (k + 1) + 1, soit 2ᵏ⁺¹ ≥ k + 2.\n• 2ᵏ + 1 : on a ajouté 1 au terme au lieu de changer l'exposant.\n• 2ᵏ⁺¹ ≥ k + 1 : on a oublié de remplacer k dans le membre de droite.\n• 2ᵏ ≥ k + 2 : on a oublié de remplacer k dans le membre de gauche.",
    "image": "",
    "variables": "",

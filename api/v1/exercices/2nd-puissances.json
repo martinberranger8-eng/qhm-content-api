@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "Puissances",
- "maj": 1796137187,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Utiliser les propriétés des puissances",
@@ -26,7 +26,7 @@
    "reponse": "Il a tort : sans parenthèses, le carré ne porte que sur 4, donc $-4^2 = -16$.",
    "tolerance": "",
    "unite": "",
-   "choix": "Il a tort : sans parenthèses, le carré ne porte que sur 4, donc $-4^2 = -16$. | Il a raison. | Il a tort : $-4^2 = -8$. | Il a tort : $-4^2 = 8$.",
+   "choix": "Il a raison. | Il a tort : $-4^2 = -8$. | Il a tort : $-4^2 = 8$. | Il a tort : sans parenthèses, le carré ne porte que sur 4, donc $-4^2 = -16$.",
    "correction": "$-4^2 = -(4 \\times 4)$\n$-4^2 = -16$\nC’est $(-4)^2$ qui vaut 16.",
    "image": "",
    "variables": "",

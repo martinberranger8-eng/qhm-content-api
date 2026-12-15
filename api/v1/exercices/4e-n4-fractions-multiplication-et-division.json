@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "N4. Fractions : multiplication et division",
- "maj": 1796219921,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Multiplier des fractions",
@@ -26,7 +26,7 @@
    "reponse": "$\\dfrac{{a*c}}{{b*d}}$",
    "tolerance": "",
    "unite": "",
-   "choix": "$\\dfrac{{a*c}}{{b*d}}$ | $\\dfrac{{a+c}}{{b+d}}$ | $\\dfrac{{a*c}}{{d}}$ | $\\dfrac{{a*d}}{{b*c}}$",
+   "choix": "$\\dfrac{{a+c}}{{b+d}}$ | $\\dfrac{{a*c}}{{b*d}}$ | $\\dfrac{{a*c}}{{d}}$ | $\\dfrac{{a*d}}{{b*c}}$",
    "correction": "$\\dfrac{{a}}{{b}} \\times \\dfrac{{c}}{{d}} = \\dfrac{{a} \\times {c}}{{b} \\times {d}}$\n$= \\dfrac{{a*c}}{{b*d}}$\n$\\dfrac{{a+c}}{{b+d}}$ : on a additionné les numérateurs et les dénominateurs.\n$\\dfrac{{a*d}}{{b*c}}$ : on a multiplié « en croix ».",
    "image": "",
    "variables": "k=0..7 ; a=(7)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-5040)+(5)*(k-0)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(720)+(2)*(k-0)*(k-1)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-240)+(1)*(k-0)*(k-1)*(k-2)*(k-4)*(k-5)*(k-6)*(k-7)/(144)+(9)*(k-0)*(k-1)*(k-2)*(k-3)*(k-5)*(k-6)*(k-7)/(-144)+(9)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-6)*(k-7)/(240)+(9)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-7)/(-720)+(1)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)/(5040) ; b=(2)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-5040)+(9)*(k-0)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(720)+(7)*(k-0)*(k-1)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-240)+(2)*(k-0)*(k-1)*(k-2)*(k-4)*(k-5)*(k-6)*(k-7)/(144)+(4)*(k-0)*(k-1)*(k-2)*(k-3)*(k-5)*(k-6)*(k-7)/(-144)+(2)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-6)*(k-7)/(240)+(2)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-7)/(-720)+(8)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)/(5040) ; c=(7)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-5040)+(5)*(k-0)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(720)+(8)*(k-0)*(k-1)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-240)+(5)*(k-0)*(k-1)*(k-2)*(k-4)*(k-5)*(k-6)*(k-7)/(144)+(3)*(k-0)*(k-1)*(k-2)*(k-3)*(k-5)*(k-6)*(k-7)/(-144)+(3)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-6)*(k-7)/(240)+(5)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-7)/(-720)+(5)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)/(5040) ; d=(9)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-5040)+(2)*(k-0)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(720)+(3)*(k-0)*(k-1)*(k-3)*(k-4)*(k-5)*(k-6)*(k-7)/(-240)+(3)*(k-0)*(k-1)*(k-2)*(k-4)*(k-5)*(k-6)*(k-7)/(144)+(8)*(k-0)*(k-1)*(k-2)*(k-3)*(k-5)*(k-6)*(k-7)/(-144)+(5)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-6)*(k-7)/(240)+(8)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-7)/(-720)+(3)*(k-0)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)*(k-6)/(5040)",
@@ -698,7 +698,7 @@
    "reponse": "La division",
    "tolerance": "",
    "unite": "",
-   "choix": "La division | La soustraction | On calcule de gauche à droite | Peu importe",
+   "choix": "La soustraction | On calcule de gauche à droite | Peu importe | La division",
    "correction": "La division est prioritaire sur la soustraction.\nOn calcule d’abord $\\dfrac{1}{6} \\div \\dfrac{2}{3}$.",
    "image": "",
    "variables": "",

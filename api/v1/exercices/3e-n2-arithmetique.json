@@ -1,7 +1,7 @@
 {
  "niveau": "3e",
  "chapitre": "N2. Arithmétique",
- "maj": 1796053843,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Décomposer un nombre en produit de facteurs premiers",
@@ -42,7 +42,7 @@
    "reponse": "Il a tort : {a/2} n’est pas un nombre premier",
    "tolerance": "",
    "unite": "",
-   "choix": "Il a tort : {a/2} n’est pas un nombre premier | Il a raison | Il a tort : 2 n’est pas un nombre premier | Il a tort : le produit ne vaut pas {a}",
+   "choix": "Il a raison | Il a tort : {a/2} n’est pas un nombre premier | Il a tort : 2 n’est pas un nombre premier | Il a tort : le produit ne vaut pas {a}",
    "correction": "Le produit 2 × {a/2} vaut bien {a}, mais {a/2} n’est pas un nombre premier (il est divisible par 3).\nIl faut continuer à décomposer {a/2}.",
    "image": "",
    "variables": "a=30|42|66|78|102|114",
@@ -506,7 +506,7 @@
    "reponse": "[[forme 1]]Le plus grand diviseur commun à {a} et {b}[[/forme]][[forme 2]]Le plus petit multiple commun à {a} et {b}[[/forme]][[forme 3]]Le plus grand diviseur commun à {a} et {b}[[/forme]][[forme 4]]Le plus petit multiple commun à {a} et {b}[[/forme]]",
    "tolerance": "",
    "unite": "",
-   "choix": "[[forme 1]]Le plus grand diviseur commun à {a} et {b}[[/forme]][[forme 2]]Le plus petit multiple commun à {a} et {b}[[/forme]][[forme 3]]Le plus grand diviseur commun à {a} et {b}[[/forme]][[forme 4]]Le plus petit multiple commun à {a} et {b}[[/forme]] | [[forme 1]]Le plus petit multiple commun à {a} et {b}[[/forme]][[forme 2]]Le plus grand diviseur commun à {a} et {b}[[/forme]][[forme 3]]Le plus petit multiple commun à {a} et {b}[[/forme]][[forme 4]]Le plus grand diviseur commun à {a} et {b}[[/forme]] | {a} + {b} | {a} × {b}",
+   "choix": "[[forme 1]]Le plus petit multiple commun à {a} et {b}[[/forme]][[forme 2]]Le plus grand diviseur commun à {a} et {b}[[/forme]][[forme 3]]Le plus petit multiple commun à {a} et {b}[[/forme]][[forme 4]]Le plus grand diviseur commun à {a} et {b}[[/forme]] | {a} + {b} | {a} × {b} | [[forme 1]]Le plus grand diviseur commun à {a} et {b}[[/forme]][[forme 2]]Le plus petit multiple commun à {a} et {b}[[/forme]][[forme 3]]Le plus grand diviseur commun à {a} et {b}[[/forme]][[forme 4]]Le plus petit multiple commun à {a} et {b}[[/forme]]",
    "correction": "[[forme 1]]On partage sans reste en le plus grand nombre de cartons : plus grand diviseur commun.[[/forme]][[forme 2]]On cherche quand les deux tours se terminent de nouveau en même temps : plus petit multiple commun.[[/forme]][[forme 3]]Le côté du carré doit diviser {a} et {b}, et être le plus grand possible : plus grand diviseur commun.[[/forme]][[forme 4]]On cherche quand les deux arrêts se reproduisent ensemble : plus petit multiple commun.[[/forme]]",
    "image": "",
    "variables": "forme=1..4 ; a=48|54|72|84 ; b=36|60|90|120",

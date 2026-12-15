@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "Calcul fractionnaire",
- "maj": 1796137187,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Simplifier une fraction",
@@ -474,7 +474,7 @@
    "reponse": "Il a tort : la multiplication se fait avant l’addition.",
    "tolerance": "",
    "unite": "",
-   "choix": "Il a tort : la multiplication se fait avant l’addition. | Il a raison. | Il a tort : il fallait d’abord tout mettre au même dénominateur. | Il a tort : on calcule toujours de droite à gauche.",
+   "choix": "Il a raison. | Il a tort : la multiplication se fait avant l’addition. | Il a tort : il fallait d’abord tout mettre au même dénominateur. | Il a tort : on calcule toujours de droite à gauche.",
    "correction": "La multiplication est prioritaire :\n$\\dfrac{2}{3} \\times \\dfrac{3}{4} = \\dfrac{1}{2}$\n$\\dfrac{1}{3} + \\dfrac{1}{2} = \\dfrac{2}{6} + \\dfrac{3}{6}$\n$= \\dfrac{5}{6}$\nLe bon résultat est $\\dfrac{5}{6}$.",
    "image": "",
    "variables": "",

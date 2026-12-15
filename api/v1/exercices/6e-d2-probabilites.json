@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "D2. Probabilités",
- "maj": 1796204423,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Connaitre le vocabulaire des probabilités",
@@ -170,7 +170,7 @@
    "reponse": "1/{n}",
    "tolerance": "",
    "unite": "",
-   "choix": "1/{n} | {n} | 1/2 | {m}/{n}",
+   "choix": "{n} | 1/2 | 1/{n} | {m}/{n}",
    "correction": "Il y a 1 issue favorable (le {m}) sur {n} issues : la probabilité est 1/{n}.\nUne probabilité est toujours comprise entre 0 et 1 : {n} n’est pas possible.",
    "image": "",
    "variables": "n=4|6|10|12|20 ; m=2..4",

@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "D4. Initiation à la pensée informatique",
- "maj": 1796204423,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Produire et exécuter une séquence d'instructions",
@@ -10,7 +10,7 @@
    "reponse": "({x+1} ; {y+2})",
    "tolerance": "",
    "unite": "",
-   "choix": "({x+1} ; {y+2}) | ({x+2} ; {y+1}) | ({x-1} ; {y+2}) | ({x+1} ; {y})",
+   "choix": "({x+2} ; {y+1}) | ({x-1} ; {y+2}) | ({x+1} ; {y}) | ({x+1} ; {y+2})",
    "correction": "N : ({x} ; {y+1}), puis N : ({x} ; {y+2}), puis E : ({x+1} ; {y+2}).",
    "image": "",
    "variables": "x=1..9 ; y=1..9",
@@ -362,7 +362,7 @@
    "reponse": "de haut en bas, un par un",
    "tolerance": "",
    "unite": "",
-   "choix": "de haut en bas, un par un | de bas en haut | tous en même temps | dans un ordre au hasard",
+   "choix": "de bas en haut | tous en même temps | de haut en bas, un par un | dans un ordre au hasard",
    "correction": "Après le bloc de départ (drapeau vert), Scratch exécute les blocs dans l’ordre de la pile.\nIl commence par celui du haut et descend, un bloc après l’autre.",
    "image": "",
    "variables": "",

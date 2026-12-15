@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "N5. Puissances",
- "maj": 1796219921,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Utiliser la notion de puissance",
@@ -586,7 +586,7 @@
    "reponse": "$10^3$ et $10^4$",
    "tolerance": "",
    "unite": "",
-   "choix": "$10^3$ et $10^4$ | $10^2$ et $10^3$ | $10^4$ et $10^5$ | $10^7$ et $10^3$",
+   "choix": "$10^2$ et $10^3$ | $10^4$ et $10^5$ | $10^7$ et $10^3$ | $10^3$ et $10^4$",
    "correction": "1 000 < 7 300 < 10 000\n$10^3$ < 7 300 < $10^4$",
    "image": "",
    "variables": "",
@@ -842,7 +842,7 @@
    "reponse": "Faux : 0,6 a été multiplié par 10, l’exposant doit diminuer : 6 × 10⁴.",
    "tolerance": "",
    "unite": "",
-   "choix": "Faux : 0,6 a été multiplié par 10, l’exposant doit diminuer : 6 × 10⁴. | C’est juste. | Faux : c’est 6 × 10⁵. | Faux : c’est 60 × 10⁴.",
+   "choix": "C’est juste. | Faux : c’est 6 × 10⁵. | Faux : c’est 60 × 10⁴. | Faux : 0,6 a été multiplié par 10, l’exposant doit diminuer : 6 × 10⁴.",
    "correction": "$0{,}6 = 6 \\times 10^{-1}$\n$0{,}6 \\times 10^{5} = 6 \\times 10^{-1} \\times 10^5$\n$= 6 \\times 10^{4}$",
    "image": "",
    "variables": "",

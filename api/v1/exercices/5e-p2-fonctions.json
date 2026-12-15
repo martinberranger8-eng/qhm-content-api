@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "P2. Fonctions",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Produire un tableau de valeurs à partir d'un graphique",
@@ -218,7 +218,7 @@
    "reponse": "l’ordonnée du point de la courbe",
    "tolerance": "",
    "unite": "",
-   "choix": "l’ordonnée du point de la courbe | l’abscisse du point | le numéro de la graduation | la pente",
+   "choix": "l’abscisse du point | le numéro de la graduation | l’ordonnée du point de la courbe | la pente",
    "correction": "Je pars de l’abscisse donnée.\nJe lis l’ordonnée correspondante sur l’axe vertical.",
    "image": "",
    "variables": "",

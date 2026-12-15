@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "N1. Opérations sur les nombres relatifs",
- "maj": 1796066686,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Additionner et soustraire des nombres relatifs",
@@ -234,7 +234,7 @@
    "reponse": "0, 2 ou 4",
    "tolerance": "",
    "unite": "",
-   "choix": "0, 2 ou 4 | 1, 3 ou 5 | 5 seulement | Aucun",
+   "choix": "1, 3 ou 5 | 0, 2 ou 4 | 5 seulement | Aucun",
    "correction": "Le produit est positif quand le nombre de facteurs négatifs est pair.\nParmi 5 facteurs : 0, 2 ou 4 facteurs négatifs.",
    "image": "",
    "variables": "",

@@ -1,7 +1,7 @@
 {
  "niveau": "3e",
  "chapitre": "G5. Géométrie dans l’espace",
- "maj": 1796053843,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Reconnaître les solides, la sphère et la boule",
@@ -58,7 +58,7 @@
    "reponse": "À l’extérieur de la boule",
    "tolerance": "",
    "unite": "",
-   "choix": "À l’extérieur de la boule | Dans la boule, mais pas sur la sphère | Sur la sphère | Au centre de la boule",
+   "choix": "Dans la boule, mais pas sur la sphère | À l’extérieur de la boule | Sur la sphère | Au centre de la boule",
    "correction": "OM = {d} cm et {d} > {r}.\nM est plus loin de O que le rayon : il est à l’extérieur de la boule.",
    "image": "",
    "variables": "r=3..6 ; d=7..10",

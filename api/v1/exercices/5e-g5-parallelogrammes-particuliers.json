@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "G5. Parallélogrammes particuliers",
- "maj": 1796204423,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Caractériser un parallélogramme particulier",
@@ -666,7 +666,7 @@
    "reponse": "45°",
    "tolerance": "",
    "unite": "",
-   "choix": "45° | 90° | 60° | 30°",
+   "choix": "90° | 60° | 30° | 45°",
    "correction": "$\\widehat{AOB}$ = 90° et OA = OB.\n(180 − 90) ÷ 2 = 45°",
    "image": "",
    "variables": "",

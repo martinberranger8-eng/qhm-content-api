@@ -1,7 +1,7 @@
 {
  "niveau": "3e",
  "chapitre": "G2. Homothétie et triangles semblables",
- "maj": 1796053843,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Construire l’image d’un point par une homothétie",
@@ -298,7 +298,7 @@
    "reponse": "{k*a} cm, {k*b} cm et {k*c} cm",
    "tolerance": "",
    "unite": "",
-   "choix": "{k*a} cm, {k*b} cm et {k*c} cm | {a+k} cm, {b+k} cm et {c+k} cm | {k*a} cm, {k*b} cm et {c} cm | {a} cm, {b} cm et {k*c} cm",
+   "choix": "{a+k} cm, {b+k} cm et {c+k} cm | {k*a} cm, {k*b} cm et {c} cm | {a} cm, {b} cm et {k*c} cm | {k*a} cm, {k*b} cm et {k*c} cm",
    "correction": "Les côtés {k*a}, {k*b} et {k*c} sont ceux de ABC multipliés par {k} : ils sont proportionnels.\nLes deux triangles sont semblables.\nAjouter le même nombre ne donne pas des longueurs proportionnelles.",
    "image": "",
    "variables": "a=3..5 ; b=6..7 ; c=8..9 ; k=2..3",

@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "N2. Fractions",
- "maj": 1796053831,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Utiliser des fractions dans des cas de partage",
@@ -10,7 +10,7 @@
    "reponse": "$\\dfrac{{a}}{{b}}$",
    "tolerance": "",
    "unite": "",
-   "choix": "$\\dfrac{{a}}{{b}}$ | $\\dfrac{{b}}{{a}}$ | $\\dfrac{{a}}{{b-a}}$ | $\\dfrac{{b-a}}{{b}}$",
+   "choix": "$\\dfrac{{b}}{{a}}$ | $\\dfrac{{a}}{{b-a}}$ | $\\dfrac{{b-a}}{{b}}$ | $\\dfrac{{a}}{{b}}$",
    "correction": "La pizza est partagée en {b} parts égales : le dénominateur est {b}.\nTom en mange {a} : le numérateur est {a}.\nTom a mangé $\\dfrac{{a}}{{b}}$ de la pizza.",
    "image": "",
    "variables": "b=7|9|11 ; a=2..5",
@@ -298,7 +298,7 @@
    "reponse": "$\\dfrac{{b+1}}{{b}}$",
    "tolerance": "",
    "unite": "",
-   "choix": "$\\dfrac{{b+1}}{{b}}$ | $\\dfrac{{b}}{{b+1}}$ | $\\dfrac{1}{{b+1}}$ | $\\dfrac{{b+1}}{{b-1}}$",
+   "choix": "$\\dfrac{{b}}{{b+1}}$ | $\\dfrac{1}{{b+1}}$ | $\\dfrac{{b+1}}{{b-1}}$ | $\\dfrac{{b+1}}{{b}}$",
    "correction": "Entre 0 et 1, l’unité est partagée en {b} parts égales : chaque graduation vaut $\\dfrac{1}{{b}}$.\nA est à {b+1} graduations de 0 : son abscisse est $\\dfrac{{b+1}}{{b}}$.",
    "image": "",
    "variables": "b=3|4|5",

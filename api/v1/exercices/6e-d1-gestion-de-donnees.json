@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "D1. Gestion de données",
- "maj": 1796204423,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Organiser des données dans un tableau",
@@ -74,7 +74,7 @@
    "reponse": "Écrire =SOMME(B2:B{r})",
    "tolerance": "",
    "unite": "",
-   "choix": "Écrire =SOMME(B2:B{r}) | Écrire SOMME(B2;B{r}) | Écrire =AJOUTER(B2:B{r}) | Écrire =B2:B{r}",
+   "choix": "Écrire SOMME(B2;B{r}) | Écrire =SOMME(B2:B{r}) | Écrire =AJOUTER(B2:B{r}) | Écrire =B2:B{r}",
    "correction": "La formule commence par « = » et utilise la fonction SOMME sur la plage B2:B{r}.\nSOMME(B2;B{r}) sans « = » ne calcule rien, et même avec « = », le point-virgule n’additionnerait que B2 et B{r}.",
    "image": "",
    "variables": "r=5..12",
@@ -234,7 +234,7 @@
    "reponse": "À pied",
    "tolerance": "",
    "unite": "",
-   "choix": "À pied | Bus | Voiture | Vélo",
+   "choix": "Bus | Voiture | Vélo | À pied",
    "correction": "La part « À pied » occupe la moitié du disque : la moitié des élèves vient à pied.",
    "image": "6e-d1-transport.png",
    "variables": "",

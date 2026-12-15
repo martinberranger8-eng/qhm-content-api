@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "G2. Théorème de Pythagore",
- "maj": 1796222600,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Connaître la notion de racine carrée",
@@ -90,7 +90,7 @@
    "reponse": "KM² = KL² + LM²",
    "tolerance": "",
    "unite": "",
-   "choix": "KM² = KL² + LM² | KL² = KM² + LM² | LM² = KL² + KM² | KM = KL + LM",
+   "choix": "KL² = KM² + LM² | LM² = KL² + KM² | KM = KL + LM | KM² = KL² + LM²",
    "correction": "Le triangle KLM est rectangle en L, son hypoténuse est [KM] : c'est le côté opposé à l'angle droit, et le plus grand côté.\nD'après le théorème de Pythagore, on a : KM² = KL² + LM².\nAttention : l'égalité porte sur les CARRÉS des longueurs.\nKM = KL + LM est faux.",
    "image": "4e-g2-klm.png",
    "variables": "",

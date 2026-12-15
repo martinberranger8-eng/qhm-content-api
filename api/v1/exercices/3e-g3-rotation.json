@@ -1,7 +1,7 @@
 {
  "niveau": "3e",
  "chapitre": "G3. Rotation",
- "maj": 1796053843,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Construire l’image d’un point par une rotation",
@@ -202,7 +202,7 @@
    "reponse": "un périmètre de {p} cm et une aire de {s} cm²",
    "tolerance": "",
    "unite": "",
-   "choix": "un périmètre de {p} cm et une aire de {s} cm² | un périmètre de {2*p} cm et une aire de {s} cm² | un périmètre de {p} cm et une aire de {2*s} cm² | un périmètre de {2*p} cm et une aire de {4*s} cm²",
+   "choix": "un périmètre de {2*p} cm et une aire de {s} cm² | un périmètre de {p} cm et une aire de {2*s} cm² | un périmètre de {2*p} cm et une aire de {4*s} cm² | un périmètre de {p} cm et une aire de {s} cm²",
    "correction": "Une rotation conserve les longueurs, donc le périmètre, et elle conserve les aires.\nA’B’C’ a un périmètre de {p} cm et une aire de {s} cm².",
    "image": "",
    "variables": "p=12..20 ; s=6..15",

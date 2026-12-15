@@ -1,7 +1,7 @@
 {
  "niveau": "3e",
  "chapitre": "D4. Statistiques",
- "maj": 1796053843,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Calculer des effectifs et des fréquences",
@@ -394,7 +394,7 @@
    "reponse": "la série A",
    "tolerance": "",
    "unite": "",
-   "choix": "la série A | la série B | on ne peut rien dire | les deux",
+   "choix": "la série B | on ne peut rien dire | la série A | les deux",
    "correction": "Plus l’étendue est petite, plus les valeurs sont regroupées.\n{a} < {b} : la série A est la plus regroupée.",
    "image": "",
    "variables": "a=3..9 ; b=12..25",

@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "N3. Fractions : comparaison et addition",
- "maj": 1796219921,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Utiliser la fraction comme quotient",
@@ -186,7 +186,7 @@
    "reponse": "0,{a}{a}",
    "tolerance": "",
    "unite": "",
-   "choix": "0,{a}{a} | 0,{a}{a+1} | 0,{a} | {a},9",
+   "choix": "0,{a}{a+1} | 0,{a} | {a},9 | 0,{a}{a}",
    "correction": "{a} ÷ 9 = 0,{a}{a}{a}{a}….\nLe chiffre {a} se répète sans fin.\nPar défaut au centième, je garde deux chiffres après la virgule et je coupe : $\\dfrac{{a}}{{9}}$ ≈ 0,{a}{a}.",
    "image": "",
    "variables": "a=1..8",
@@ -858,7 +858,7 @@
    "reponse": "$\\dfrac{7}{6}$",
    "tolerance": "",
    "unite": "",
-   "choix": "$\\dfrac{7}{6}$ | $\\dfrac{6}{9}$ | $\\dfrac{6}{18}$ | $\\dfrac{5}{18}$",
+   "choix": "$\\dfrac{6}{9}$ | $\\dfrac{7}{6}$ | $\\dfrac{6}{18}$ | $\\dfrac{5}{18}$",
    "correction": "On ne peut pas additionner les dénominateurs : il faut d’abord réduire au même dénominateur.\n$\\dfrac{5}{6} + \\dfrac{1}{3} = \\dfrac{5}{6} + \\dfrac{1 \\times 2}{3 \\times 2}$\n$= \\dfrac{5}{6} + \\dfrac{2}{6}$\n$= \\dfrac{7}{6}$",
    "image": "",
    "variables": "",

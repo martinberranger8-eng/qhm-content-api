@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "P1. Proportionnalité",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Résoudre des problèmes de proportionnalité",
@@ -538,7 +538,7 @@
    "reponse": "1 m",
    "tolerance": "",
    "unite": "",
-   "choix": "1 m | 100 m | 10 cm | 1 km",
+   "choix": "100 m | 10 cm | 1 km | 1 m",
    "correction": "1 cm représente 100 cm.\n100 cm = 1 m",
    "image": "",
    "variables": "",
@@ -618,7 +618,7 @@
    "reponse": "une droite qui passe par l’origine du repère",
    "tolerance": "",
    "unite": "",
-   "choix": "une droite qui passe par l’origine du repère | une droite qui ne passe pas par l’origine | une courbe qui n’est pas une droite | des points qui ne sont pas alignés",
+   "choix": "une droite qui ne passe pas par l’origine | une droite qui passe par l’origine du repère | une courbe qui n’est pas une droite | des points qui ne sont pas alignés",
    "correction": "Situation de proportionnalité ⟺ points alignés avec l’origine du repère : c’est une droite qui passe par l’origine.",
    "image": "",
    "variables": "",

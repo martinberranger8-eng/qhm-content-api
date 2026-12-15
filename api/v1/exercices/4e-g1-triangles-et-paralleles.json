@@ -1,7 +1,7 @@
 {
  "niveau": "4e",
  "chapitre": "G1. Triangles et parallèles",
- "maj": 1796219921,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Utiliser les cas d'égalité de triangles",
@@ -570,7 +570,7 @@
    "reponse": "$\\dfrac{AM}{AB} = \\dfrac{AN}{MN}$",
    "tolerance": "",
    "unite": "",
-   "choix": "$\\dfrac{AM}{AB} = \\dfrac{AN}{MN}$ | $\\dfrac{AM}{AB} = \\dfrac{MN}{BC}$ | $\\dfrac{AN}{AC} = \\dfrac{MN}{BC}$ | $\\dfrac{AM}{AB} = \\dfrac{AN}{AC}$",
+   "choix": "$\\dfrac{AM}{AB} = \\dfrac{MN}{BC}$ | $\\dfrac{AN}{AC} = \\dfrac{MN}{BC}$ | $\\dfrac{AM}{AB} = \\dfrac{AN}{AC}$ | $\\dfrac{AM}{AB} = \\dfrac{AN}{MN}$",
    "correction": "Chaque rapport compare un côté du petit triangle au côté correspondant du grand.\nAN/MN mélange deux côtés du petit triangle : c’est faux.",
    "image": "",
    "variables": "",

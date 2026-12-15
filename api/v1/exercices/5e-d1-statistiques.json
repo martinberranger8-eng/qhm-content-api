@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "D1. Statistiques",
- "maj": 1796227996,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Calculer des effectifs et des fréquences",
@@ -362,7 +362,7 @@
    "reponse": "« =SOMME(B2:B6) »",
    "tolerance": "",
    "unite": "",
-   "choix": "« =SOMME(B2:B6) » | « =B2+B6 » | « =B2*B6 » | « SOMME(B2) »",
+   "choix": "« =B2+B6 » | « =B2*B6 » | « SOMME(B2) » | « =SOMME(B2:B6) »",
    "correction": "Il faut additionner toutes les cellules de B2 à B6.\n« =SOMME(B2:B6) »",
    "image": "",
    "variables": "",

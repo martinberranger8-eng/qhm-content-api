@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "N2. Calcul numérique et littéral",
- "maj": 1796053852,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Définition de la racine carrée",
@@ -90,7 +90,7 @@
    "reponse": "$6\\sqrt{2}$",
    "tolerance": "",
    "unite": "",
-   "choix": "$6\\sqrt{2}$ | $2\\sqrt{18}$ | $36\\sqrt{2}$ | $3\\sqrt{8}$",
+   "choix": "$2\\sqrt{18}$ | $36\\sqrt{2}$ | $3\\sqrt{8}$ | $6\\sqrt{2}$",
    "correction": "$72 = 36 \\times 2$ et 36 est le plus grand carré parfait qui divise 72\n$\\sqrt{72} = \\sqrt{36} \\times \\sqrt{2}$\n$= 6\\sqrt{2}$.\n$2\\sqrt{18}$ et $3\\sqrt{8}$ sont égaux à $\\sqrt{72}$, mais on peut encore simplifier : $\\sqrt{18} = 3\\sqrt{2}$ et $\\sqrt{8} = 2\\sqrt{2}$.\n$36\\sqrt{2}$ : on a oublié de prendre la racine de 36.",
    "image": "",
    "variables": "",
@@ -298,7 +298,7 @@
    "reponse": "$x^2 + 10x + 25$",
    "tolerance": "",
    "unite": "",
-   "choix": "$x^2 + 10x + 25$ | $x^2 + 25$ | $x^2 + 5x + 25$ | $2x + 10$",
+   "choix": "$x^2 + 25$ | $x^2 + 5x + 25$ | $x^2 + 10x + 25$ | $2x + 10$",
    "correction": "$(x + 5)^2 = x^2 + 2 \\times x \\times 5 + 5^2$\n$= x^2 + 10x + 25$.\n$x^2 + 25$ : on a oublié le double produit $2ab$.\nPour $x = 1$\n$(1 + 5)^2 = 36$, mais $1 + 25 = 26$.\n$2x + 10$ : c’est $2(x + 5)$, pas $(x + 5)^2$.",
    "image": "",
    "variables": "",

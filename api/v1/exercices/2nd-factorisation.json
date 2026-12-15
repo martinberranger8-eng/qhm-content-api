@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "Factorisation",
- "maj": 1796137187,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Factoriser avec un facteur commun simple",
@@ -186,7 +186,7 @@
    "reponse": "$(2x - 1)$",
    "tolerance": "",
    "unite": "",
-   "choix": "$(2x - 1)$ | $x$ | $5$ | $(5 + x)$",
+   "choix": "$x$ | $5$ | $(5 + x)$ | $(2x - 1)$",
    "correction": "$(2x - 1)$ apparaît dans les deux termes.\n$5(2x - 1) + x(2x - 1) = (2x - 1)(5 + x)$",
    "image": "",
    "variables": "",

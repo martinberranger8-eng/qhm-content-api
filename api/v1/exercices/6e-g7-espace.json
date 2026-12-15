@@ -1,7 +1,7 @@
 {
  "niveau": "6e",
  "chapitre": "G7. Espace",
- "maj": 1796053831,
+ "maj": 1797266025,
  "exercices": [
   {
    "sousPartie": "Caractériser des solides et des patrons",
@@ -170,7 +170,7 @@
    "reponse": "6",
    "tolerance": "",
    "unite": "",
-   "choix": "6 | 4 | 8 | 12",
+   "choix": "4 | 8 | 6 | 12",
    "correction": "Un cube a 6 faces carrées : son patron a 6 carrés.",
    "image": "",
    "variables": "",
@@ -202,7 +202,7 @@
    "reponse": "b.",
    "tolerance": "",
    "unite": "",
-   "choix": "b. | a. | c. | d.",
+   "choix": "a. | c. | d. | b.",
    "correction": "b. : de face, une colonne de 2 à gauche puis deux carrés.\nDe dessus, 3 cubes devant et 2 derrière à gauche.\nDe droite, 1 carré devant et 2 derrière : tout correspond.\na. : de face, la colonne de 2 serait au milieu.\nc. : de dessus, le trou ne serait pas au même endroit.\nd. : de droite, on verrait une colonne de 2 devant.",
    "image": "6e-g7-quel-assemblage.png",
    "variables": "",
@@ -282,7 +282,7 @@
    "reponse": "1 cm³",
    "tolerance": "",
    "unite": "",
-   "choix": "1 cm³ | 1 cm² | 6 cm² | 1 cm",
+   "choix": "1 cm² | 1 cm³ | 6 cm² | 1 cm",
    "correction": "Le cube de 1 cm d’arête est l’unité de volume : 1 cm³ (centimètre cube).\ncm² est une unité d’aire et cm une unité de longueur.",
    "image": "",
    "variables": "",
