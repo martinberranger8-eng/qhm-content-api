@@ -1,5 +1,5 @@
 {
-    "version": 1797266025,
+    "version": 1797345817,
     "videos": {
         "maj": 1797188847,
         "chapitres": [
@@ -4962,36 +4962,36 @@
             "fichier": "4e-n1-operations-sur-les-nombres-relatifs",
             "niveau": "4e",
             "chapitre": "N1. Opérations sur les nombres relatifs",
-            "maj": 1797266025,
-            "nb": 28,
+            "maj": 1797341254,
+            "nb": 58,
             "nbCours": 12,
-            "nbPaliers": 28,
-            "nbAides": 28,
+            "nbPaliers": 58,
+            "nbAides": 58,
             "nbR": 0,
             "sousParties": [
                 {
                     "label": "Additionner et soustraire des nombres relatifs",
-                    "nb": 7,
+                    "nb": 17,
                     "cours": 4
                 },
                 {
                     "label": "Multiplier des nombres relatifs",
-                    "nb": 6,
+                    "nb": 13,
                     "cours": 4
                 },
                 {
                     "label": "Diviser des nombres relatifs",
-                    "nb": 5,
+                    "nb": 8,
                     "cours": 2
                 },
                 {
                     "label": "Calculer avec des nombres relatifs",
-                    "nb": 6,
+                    "nb": 14,
                     "cours": 2
                 },
                 {
                     "label": "Résoudre des problèmes",
-                    "nb": 4,
+                    "nb": 6,
                     "cours": 0
                 }
             ]
