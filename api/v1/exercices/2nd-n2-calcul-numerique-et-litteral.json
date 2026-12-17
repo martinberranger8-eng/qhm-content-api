@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "N2. Calcul numérique et littéral",
- "maj": 1797266025,
+ "maj": 1797493716,
  "exercices": [
   {
    "sousPartie": "Définition de la racine carrée",
@@ -38,7 +38,7 @@
   {
    "sousPartie": "Définition de la racine carrée",
    "type": "completer",
-   "enonce": "Calculer sans calculatrice.",
+   "enonce": "Calculer sans calculatrice. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -54,7 +54,7 @@
   {
    "sousPartie": "Définition de la racine carrée",
    "type": "completer",
-   "enonce": "Compléter par deux entiers consécutifs (sans calculatrice).",
+   "enonce": "Compléter par deux entiers consécutifs (sans calculatrice). ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -102,7 +102,7 @@
   {
    "sousPartie": "Simplifier une racine carrée",
    "type": "completer",
-   "enonce": "Écrire sous la forme $a\\sqrt b$, avec $b$ le plus petit possible.",
+   "enonce": "Écrire sous la forme $a\\sqrt b$, avec $b$ le plus petit possible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -118,7 +118,7 @@
   {
    "sousPartie": "Simplifier une racine carrée",
    "type": "completer",
-   "enonce": "Calculer et écrire le résultat sous la forme $a\\sqrt b$ ou sous la forme d’un entier.",
+   "enonce": "Calculer et écrire le résultat sous la forme $a\\sqrt b$ ou sous la forme d’un entier. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -134,7 +134,7 @@
   {
    "sousPartie": "Simplifier une racine carrée",
    "type": "completer",
-   "enonce": "Calculer et écrire le résultat le plus simplement possible.",
+   "enonce": "Calculer et écrire le résultat le plus simplement possible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -198,7 +198,7 @@
   {
    "sousPartie": "Réduire une somme de racines carrées",
    "type": "completer",
-   "enonce": "Réduire.",
+   "enonce": "Réduire. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -214,7 +214,7 @@
   {
    "sousPartie": "Réduire une somme de racines carrées",
    "type": "completer",
-   "enonce": "Réduire au maximum.",
+   "enonce": "Réduire au maximum. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -246,7 +246,7 @@
   {
    "sousPartie": "Racines carrées : pour aller plus loin",
    "type": "completer",
-   "enonce": "Un rectangle a pour côtés $\\sqrt{{a}}$ cm et $\\sqrt{{a*k*k}}$ cm. Donner les résultats sous la forme $b\\sqrt{c}$ ou d’un entier.",
+   "enonce": "Un rectangle a pour côtés $\\sqrt{{a}}$ cm et $\\sqrt{{a*k*k}}$ cm. Donner les résultats sous la forme $b\\sqrt{c}$ ou d’un entier. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -262,7 +262,7 @@
   {
    "sousPartie": "Racines carrées : pour aller plus loin",
    "type": "completer",
-   "enonce": "On donne $AB = \\sqrt{{u*u*p}}$, $BC = \\sqrt{{v*v*p}}$ et $AC = \\sqrt{{(u+v)*(u+v)*p}}$. Les points A, B et C sont-ils alignés ?",
+   "enonce": "On donne $AB = \\sqrt{{u*u*p}}$, $BC = \\sqrt{{v*v*p}}$ et $AC = \\sqrt{{(u+v)*(u+v)*p}}$. Les points A, B et C sont-ils alignés ? ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -278,7 +278,7 @@
   {
    "sousPartie": "Racines carrées : pour aller plus loin",
    "type": "completer",
-   "enonce": "$x$ est un nombre strictement positif. Développer et réduire, ou simplifier. (Pour écrire x², taper x^2.)",
+   "enonce": "$x$ est un nombre strictement positif. Développer et réduire, ou simplifier. (Pour écrire x², taper x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -326,7 +326,7 @@
   {
    "sousPartie": "Développer avec les identités remarquables",
    "type": "completer",
-   "enonce": "Développer avec les identités remarquables. (Pour écrire x², taper x^2.)",
+   "enonce": "Développer avec les identités remarquables. (Pour écrire x², taper x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -342,7 +342,7 @@
   {
    "sousPartie": "Développer avec les identités remarquables",
    "type": "completer",
-   "enonce": "Développer et réduire. (Pour écrire x², taper x^2.)",
+   "enonce": "Développer et réduire. (Pour écrire x², taper x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -358,7 +358,7 @@
   {
    "sousPartie": "Développer avec les identités remarquables",
    "type": "completer",
-   "enonce": "Développer et réduire (les nombres sous les racines doivent être les plus petits possible).",
+   "enonce": "Développer et réduire (les nombres sous les racines doivent être les plus petits possible). ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -374,7 +374,7 @@
   {
    "sousPartie": "Développer avec les identités remarquables",
    "type": "completer",
-   "enonce": "Développer et réduire $A = (x - {a})^{2} + (x + {a+d})^{2}$ puis $B = (x + {c})^{2} - ({e}x - {f})^{2}$. (Pour écrire x², taper x^2.)",
+   "enonce": "Développer et réduire $A = (x - {a})^{2} + (x + {a+d})^{2}$ puis $B = (x + {c})^{2} - ({e}x - {f})^{2}$. (Pour écrire x², taper x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -454,7 +454,7 @@
   {
    "sousPartie": "Factoriser avec les identités remarquables",
    "type": "completer",
-   "enonce": "Factoriser avec une identité remarquable. (Pour écrire x², taper x^2.)",
+   "enonce": "Factoriser avec une identité remarquable. (Pour écrire x², taper x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -470,7 +470,7 @@
   {
    "sousPartie": "Factoriser avec les identités remarquables",
    "type": "completer",
-   "enonce": "Factoriser au maximum. (Pour écrire x², taper x^2.)",
+   "enonce": "Factoriser au maximum. (Pour écrire x², taper x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",

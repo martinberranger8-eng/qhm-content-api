@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "Calcul fractionnaire",
- "maj": 1797266025,
+ "maj": 1797493716,
  "exercices": [
   {
    "sousPartie": "Simplifier une fraction",
@@ -102,7 +102,7 @@
   {
    "sousPartie": "Simplifier une fraction",
    "type": "completer",
-   "enonce": "Simplifie au maximum. Donne chaque résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Simplifie au maximum. Donne chaque résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -118,7 +118,7 @@
   {
    "sousPartie": "Simplifier une fraction",
    "type": "completer",
-   "enonce": "Simplifie au maximum.",
+   "enonce": "Simplifie au maximum. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -134,7 +134,7 @@
   {
    "sousPartie": "Simplifier une fraction",
    "type": "completer",
-   "enonce": "Simplifie au maximum. Attention aux signes.",
+   "enonce": "Simplifie au maximum. Attention aux signes. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -150,7 +150,7 @@
   {
    "sousPartie": "Simplifier une fraction",
    "type": "completer",
-   "enonce": "Simplifie avant de calculer : $\\dfrac{-{a*p} \\times {c*s}}{{b*s} \\times (-{d*p})}$. Donne le résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Simplifie avant de calculer : $\\dfrac{-{a*p} \\times {c*s}}{{b*s} \\times (-{d*p})}$. Donne le résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -230,7 +230,7 @@
   {
    "sousPartie": "Additionner et soustraire des fractions",
    "type": "completer",
-   "enonce": "Calcule en prenant le produit des dénominateurs comme dénominateur commun. Donne chaque résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule en prenant le produit des dénominateurs comme dénominateur commun. Donne chaque résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -246,7 +246,7 @@
   {
    "sousPartie": "Additionner et soustraire des fractions",
    "type": "completer",
-   "enonce": "Calcule. Donne chaque résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule. Donne chaque résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -262,7 +262,7 @@
   {
    "sousPartie": "Additionner et soustraire des fractions",
    "type": "completer",
-   "enonce": "Calcule $A = \\dfrac{{a}}{{p}} + \\dfrac{{b}}{{q}} - \\dfrac{{c}}{{s}}$ en prenant le plus petit dénominateur commun. Donne le résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule $A = \\dfrac{{a}}{{p}} + \\dfrac{{b}}{{q}} - \\dfrac{{c}}{{s}}$ en prenant le plus petit dénominateur commun. Donne le résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -278,7 +278,7 @@
   {
    "sousPartie": "Additionner et soustraire des fractions",
    "type": "completer",
-   "enonce": "Calcule $B = {g} - \\left(\\dfrac{{a}}{{p}} + \\dfrac{{b}}{{q}}\\right)$. Donne le résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule $B = {g} - \\left(\\dfrac{{a}}{{p}} + \\dfrac{{b}}{{q}}\\right)$. Donne le résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -390,7 +390,7 @@
   {
    "sousPartie": "Multiplier et diviser des fractions",
    "type": "completer",
-   "enonce": "Calcule en simplifiant avant de multiplier. Donne chaque résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule en simplifiant avant de multiplier. Donne chaque résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -406,7 +406,7 @@
   {
    "sousPartie": "Multiplier et diviser des fractions",
    "type": "completer",
-   "enonce": "Calcule en multipliant par l’inverse. Donne chaque résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule en multipliant par l’inverse. Donne chaque résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -422,7 +422,7 @@
   {
    "sousPartie": "Multiplier et diviser des fractions",
    "type": "completer",
-   "enonce": "Calcule. Attention aux signes. Donne chaque résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule. Attention aux signes. Donne chaque résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -438,7 +438,7 @@
   {
    "sousPartie": "Multiplier et diviser des fractions",
    "type": "completer",
-   "enonce": "Calcule. Attention aux signes. Donne chaque résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule. Attention aux signes. Donne chaque résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -550,7 +550,7 @@
   {
    "sousPartie": "Enchaîner les calculs",
    "type": "completer",
-   "enonce": "Calcule $B = \\dfrac{{p}}{{q}}\\left(1 - \\dfrac{{t}}{{s}}\\right)$. Donne le résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule $B = \\dfrac{{p}}{{q}}\\left(1 - \\dfrac{{t}}{{s}}\\right)$. Donne le résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -566,7 +566,7 @@
   {
    "sousPartie": "Enchaîner les calculs",
    "type": "completer",
-   "enonce": "Calcule $C = \\dfrac{{a}}{{b}} - \\dfrac{{c}}{{d}} \\div \\dfrac{{f}}{{g}}$. Donne le résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule $C = \\dfrac{{a}}{{b}} - \\dfrac{{c}}{{d}} \\div \\dfrac{{f}}{{g}}$. Donne le résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -582,7 +582,7 @@
   {
    "sousPartie": "Enchaîner les calculs",
    "type": "completer",
-   "enonce": "Calcule $C = \\dfrac{\\dfrac{{a}}{{b}} + \\dfrac{{c}}{{d}}}{\\dfrac{{f}}{{g}} - \\dfrac{{h}}{{i}}}$. Donne le résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule $C = \\dfrac{\\dfrac{{a}}{{b}} + \\dfrac{{c}}{{d}}}{\\dfrac{{f}}{{g}} - \\dfrac{{h}}{{i}}}$. Donne le résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -598,7 +598,7 @@
   {
    "sousPartie": "Enchaîner les calculs",
    "type": "completer",
-   "enonce": "Calcule $D = \\dfrac{{n}}{\\dfrac{{a}}{{b}} - \\dfrac{{c}}{{d}}}$. Donne le résultat sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule $D = \\dfrac{{n}}{\\dfrac{{a}}{{b}} - \\dfrac{{c}}{{d}}}$. Donne le résultat sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -710,7 +710,7 @@
   {
    "sousPartie": "Réduire au même dénominateur",
    "type": "completer",
-   "enonce": "Écris avec un seul trait de fraction et réduis le numérateur.",
+   "enonce": "Écris avec un seul trait de fraction et réduis le numérateur. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -726,7 +726,7 @@
   {
    "sousPartie": "Réduire au même dénominateur",
    "type": "completer",
-   "enonce": "Écris avec un seul trait de fraction, en prenant le plus petit dénominateur commun ($x \\neq 0$).",
+   "enonce": "Écris avec un seul trait de fraction, en prenant le plus petit dénominateur commun ($x \\neq 0$). ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -742,7 +742,7 @@
   {
    "sousPartie": "Réduire au même dénominateur",
    "type": "completer",
-   "enonce": "Écris avec un seul trait de fraction, en prenant le plus petit dénominateur commun, et réduis le numérateur.",
+   "enonce": "Écris avec un seul trait de fraction, en prenant le plus petit dénominateur commun, et réduis le numérateur. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -758,7 +758,7 @@
   {
    "sousPartie": "Réduire au même dénominateur",
    "type": "completer",
-   "enonce": "Écris avec un seul trait de fraction, en prenant le plus petit dénominateur commun ($x \\neq 0$). (Pour écrire x², tape x^2.)",
+   "enonce": "Écris avec un seul trait de fraction, en prenant le plus petit dénominateur commun ($x \\neq 0$). (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",

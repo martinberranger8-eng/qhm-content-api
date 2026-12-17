@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "Développement",
- "maj": 1796137187,
+ "maj": 1797493716,
  "exercices": [
   {
    "sousPartie": "Simple distributivité",
@@ -102,7 +102,7 @@
   {
    "sousPartie": "Simple distributivité",
    "type": "completer",
-   "enonce": "Développe et réduis. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -118,7 +118,7 @@
   {
    "sousPartie": "Simple distributivité",
    "type": "completer",
-   "enonce": "Supprime les parenthèses, puis réduis. (Pour écrire x², tape x^2.)",
+   "enonce": "Supprime les parenthèses, puis réduis. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -134,7 +134,7 @@
   {
    "sousPartie": "Simple distributivité",
    "type": "completer",
-   "enonce": "Développe et réduis. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -150,7 +150,7 @@
   {
    "sousPartie": "Simple distributivité",
    "type": "expression",
-   "enonce": "Développe et réduis $E = x({a}x - {b}) - {c}(x - {d})$. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis $E = x({a}x - {b}) - {c}(x - {d})$. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "{a}x^2 - {b+c}x + {c*d}",
    "tolerance": "",
    "unite": "forme imposée",
@@ -230,7 +230,7 @@
   {
    "sousPartie": "Double distributivité",
    "type": "completer",
-   "enonce": "Développe et réduis. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -246,7 +246,7 @@
   {
    "sousPartie": "Double distributivité",
    "type": "expression",
-   "enonce": "Développe et réduis $({a} - {b}x)({c}x + {d})$. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis $({a} - {b}x)({c}x + {d})$. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "-{b*c}x^2 + {a*c-b*d}x + {a*d}",
    "tolerance": "",
    "unite": "forme imposée",
@@ -262,7 +262,7 @@
   {
    "sousPartie": "Double distributivité",
    "type": "completer",
-   "enonce": "Développe et réduis. Attention aux signes. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis. Attention aux signes. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -278,7 +278,7 @@
   {
    "sousPartie": "Double distributivité",
    "type": "expression",
-   "enonce": "Développe et réduis $(x^2 + {a})(x - {b})$. (Pour écrire x³, tape x^3.)",
+   "enonce": "Développe et réduis $(x^2 + {a})(x - {b})$. (Pour écrire x³, tape x^3.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "x^3 - {b}x^2 + {a}x - {a*b}",
    "tolerance": "",
    "unite": "forme imposée",
@@ -358,7 +358,7 @@
   {
    "sousPartie": "Produit (a − b)(a + b)",
    "type": "completer",
-   "enonce": "Développe avec $(a - b)(a + b) = a^2 - b^2$. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe avec $(a - b)(a + b) = a^2 - b^2$. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -374,7 +374,7 @@
   {
    "sousPartie": "Produit (a − b)(a + b)",
    "type": "completer",
-   "enonce": "Développe. Repère bien a et b, même si les termes sont dans le désordre. (Pour écrire x⁴, tape x^4.)",
+   "enonce": "Développe. Repère bien a et b, même si les termes sont dans le désordre. (Pour écrire x⁴, tape x^4.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "forme imposée",
@@ -390,7 +390,7 @@
   {
    "sousPartie": "Produit (a − b)(a + b)",
    "type": "completer",
-   "enonce": "Calcule sans calculatrice, en reconnaissant un produit $(a - b)(a + b)$.",
+   "enonce": "Calcule sans calculatrice, en reconnaissant un produit $(a - b)(a + b)$. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -406,7 +406,7 @@
   {
    "sousPartie": "Produit (a − b)(a + b)",
    "type": "expression",
-   "enonce": "Développe et réduis $E = {c}x^2 - ({a}x - {b})({a}x + {b})$. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis $E = {c}x^2 - ({a}x - {b})({a}x + {b})$. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "{c-a*a}x^2 + {b*b}",
    "tolerance": "",
    "unite": "forme imposée",
@@ -486,7 +486,7 @@
   {
    "sousPartie": "Développer et réduire",
    "type": "expression",
-   "enonce": "Développe et réduis $K = {a}x - ({b}x^2 - {c}x + {d})$. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis $K = {a}x - ({b}x^2 - {c}x + {d})$. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "-{b}x^2 + {a+c}x - {d}",
    "tolerance": "",
    "unite": "forme imposée",
@@ -502,7 +502,7 @@
   {
    "sousPartie": "Développer et réduire",
    "type": "expression",
-   "enonce": "Développe et réduis $L = ({a}x^2 - {b}x + {c}) - ({d}x^2 + {f}x - {g})$. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis $L = ({a}x^2 - {b}x + {c}) - ({d}x^2 + {f}x - {g})$. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "{a-d}x^2 - {b+f}x + {c+g}",
    "tolerance": "",
    "unite": "forme imposée",
@@ -518,7 +518,7 @@
   {
    "sousPartie": "Développer et réduire",
    "type": "expression",
-   "enonce": "Développe et réduis $F = {m}(x - {a})({b}x + {c})$. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis $F = {m}(x - {a})({b}x + {c})$. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "{m*b}x^2 - {m*(a*b-c)}x - {m*a*c}",
    "tolerance": "",
    "unite": "forme imposée",
@@ -534,7 +534,7 @@
   {
    "sousPartie": "Développer et réduire",
    "type": "expression",
-   "enonce": "Développe et réduis $J = (x + {a})(x - {b}) - ({c}x - {d})(x + {f})$. (Pour écrire x², tape x^2.)",
+   "enonce": "Développe et réduis $J = (x + {a})(x - {b}) - ({c}x - {d})(x + {f})$. (Pour écrire x², tape x^2.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "-{p}x^2 + {q}x + {s}",
    "tolerance": "",
    "unite": "forme imposée",

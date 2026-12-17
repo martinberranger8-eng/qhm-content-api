@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "Remédiation – Automatismes 2 – 2nde 1",
- "maj": 1796053852,
+ "maj": 1797493716,
  "exercices": [
   {
    "sousPartie": "1.1",
@@ -22,7 +22,7 @@
   {
    "sousPartie": "1.1",
    "type": "completer",
-   "enonce": "Calculer sans calculatrice (attention aux parenthèses).",
+   "enonce": "Calculer sans calculatrice (attention aux parenthèses). ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -86,7 +86,7 @@
   {
    "sousPartie": "1.3",
    "type": "completer",
-   "enonce": "Écrire sous la forme $a^n$ ou $-a^n$, avec $a$ entier naturel.",
+   "enonce": "Écrire sous la forme $a^n$ ou $-a^n$, avec $a$ entier naturel. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -118,7 +118,7 @@
   {
    "sousPartie": "1.4",
    "type": "completer",
-   "enonce": "Écrire chaque nombre sous la forme d'une seule puissance.",
+   "enonce": "Écrire chaque nombre sous la forme d'une seule puissance. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -214,7 +214,7 @@
   {
    "sousPartie": "2.7",
    "type": "factoriser",
-   "enonce": "Factoriser : ${a}xy + x^2$",
+   "enonce": "Factoriser : ${a}xy + x^2$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "x({a}y+x)",
    "tolerance": "",
    "unite": "",
@@ -230,7 +230,7 @@
   {
    "sousPartie": "2.7",
    "type": "factoriser",
-   "enonce": "Factoriser : ${b}x^2 - {c}xy$",
+   "enonce": "Factoriser : ${b}x^2 - {c}xy$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "x({b}x-{c}y)",
    "tolerance": "",
    "unite": "",
@@ -262,7 +262,7 @@
   {
    "sousPartie": "2.8",
    "type": "factoriser",
-   "enonce": "Factoriser : $x(x + {a}) - {b}(x + {a})$",
+   "enonce": "Factoriser : $x(x + {a}) - {b}(x + {a})$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "(x+{a})(x-{b})",
    "tolerance": "",
    "unite": "",
@@ -278,7 +278,7 @@
   {
    "sousPartie": "2.8",
    "type": "factoriser",
-   "enonce": "Factoriser : ${a}(2x + {b}) + x(2x + {b})$",
+   "enonce": "Factoriser : ${a}(2x + {b}) + x(2x + {b})$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "(2x+{b})({a}+x)",
    "tolerance": "",
    "unite": "",
@@ -310,7 +310,7 @@
   {
    "sousPartie": "2.9",
    "type": "factoriser",
-   "enonce": "Factoriser au maximum : $(5x + {b})(x + {c}) - (x - {d})(x + {c})$",
+   "enonce": "Factoriser au maximum : $(5x + {b})(x + {c}) - (x - {d})(x + {c})$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "4(x+{c})(x+{m})",
    "tolerance": "",
    "unite": "",
@@ -342,7 +342,7 @@
   {
    "sousPartie": "2.1",
    "type": "factoriser",
-   "enonce": "Factoriser : $x - {a} - (x - {a})^2$",
+   "enonce": "Factoriser : $x - {a} - (x - {a})^2$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "(x-{a})({a+1}-x)",
    "tolerance": "",
    "unite": "",

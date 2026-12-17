@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "D2. Statistiques descriptives",
- "maj": 1797266025,
+ "maj": 1797493716,
  "exercices": [
   {
    "sousPartie": "Effectifs et fréquences",
@@ -182,7 +182,7 @@
   {
    "sousPartie": "Effectifs et fréquences",
    "type": "completer",
-   "enonce": "Au self, on a demandé aux élèves leur dessert préféré. {n} élèves ont choisi un fruit, ce qui représente {a} % des élèves interrogés. Le yaourt représente {b} % des réponses et la compote {c} %. Les autres élèves ont choisi un gâteau.",
+   "enonce": "Au self, on a demandé aux élèves leur dessert préféré. {n} élèves ont choisi un fruit, ce qui représente {a} % des élèves interrogés. Le yaourt représente {b} % des réponses et la compote {c} %. Les autres élèves ont choisi un gâteau. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -294,12 +294,12 @@
   {
    "sousPartie": "Moyenne pondérée",
    "type": "nombre",
-   "enonce": "[cours]Pointures vendues en une journée\nPointure | 36 | 37 | 38 | 39 | 40 | 41\nPaires vendues | {a} | {b} | {c} | {d} | {e} | {f}\n[/cours]Un magasin de chaussures a noté les pointures vendues en une journée. Calcule la pointure moyenne, arrondie au dixième.",
+   "enonce": "[cours]Pointures vendues en une journée\nPointure | 36 | 37 | 38 | 39 | 40 | 41\nPaires vendues | {a} | {b} | {c} | {d} | {e} | {f}\n[/cours]Un magasin de chaussures a noté les pointures vendues en une journée. Calcule la pointure moyenne, arrondie au dixième. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "{m}",
    "tolerance": "0.05",
    "unite": "",
    "choix": "",
-   "correction": "Effectif total :\nN = {a} + {b} + {c} + {d} + {e} + {f}\nN = {a+b+c+d+e+f}.\n$\\overline{x} = \\dfrac{{a} \\times 36 + {b} \\times 37 + {c} \\times 38 + {d} \\times 39 + {e} \\times 40 + {f} \\times 41}{{a+b+c+d+e+f}}$\n$= \\dfrac{{36*a+37*b+38*c+39*d+40*e+41*f}}{{a+b+c+d+e+f}}$\nLa pointure moyenne est environ {m}.",
+   "correction": "Effectif total :\nN = {a} + {b} + {c} + {d} + {e} + {f}\nN = {a+b+c+d+e+f}.\n$\\overline{x} = \\dfrac{{a} \\times 36 + {b} \\times 37 + {c} \\times 38 + {d} \\times 39 + {e} \\times 40 + {f} \\times 41}{{a+b+c+d+e+f}}$\n$= \\dfrac{{36*a+37*b+38*c+39*d+40*e+41*f}}{{a+b+c+d+e+f}}$\n$\\overline{x} ≈ {m}$\nLa pointure moyenne est d’environ {m}.",
    "image": "",
    "variables": "k=0..5 ; a=((-1/24)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(7/24)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-5/12)*k*(k-1)*(k-3)*(k-4)*(k-5)+(1/12)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-1/24)*k*(k-1)*(k-2)*(k-3)*(k-5)+(1/120)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; b=((-1/60)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(3/8)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-2/3)*k*(k-1)*(k-3)*(k-4)*(k-5)+(1/6)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-3/8)*k*(k-1)*(k-2)*(k-3)*(k-5)+(1/30)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; c=((-1/120)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(1/4)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-1/12)*k*(k-1)*(k-3)*(k-4)*(k-5)+(1/6)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-11/24)*k*(k-1)*(k-2)*(k-3)*(k-5)+(1/120)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; d=((-1/12)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(1/8)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-1/3)*k*(k-1)*(k-3)*(k-4)*(k-5)+(1)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-1/2)*k*(k-1)*(k-2)*(k-3)*(k-5)+(1/12)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; e=((-1/24)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(1/2)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-5/6)*k*(k-1)*(k-3)*(k-4)*(k-5)+(2/3)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-7/24)*k*(k-1)*(k-2)*(k-3)*(k-5)+(1/20)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; f=((-7/120)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(1/6)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-2/3)*k*(k-1)*(k-3)*(k-4)*(k-5)+(7/12)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-1/4)*k*(k-1)*(k-2)*(k-3)*(k-5)+(11/120)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; m=((-13/40)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(8/5)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-97/30)*k*(k-1)*(k-3)*(k-4)*(k-5)+(197/60)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-129/80)*k*(k-1)*(k-2)*(k-3)*(k-5)+(79/240)*k*(k-1)*(k-2)*(k-3)*(k-4))",
    "figure": "",
@@ -310,7 +310,7 @@
   {
    "sousPartie": "Moyenne pondérée",
    "type": "nombre",
-   "enonce": "[cours]Passagers par voiture (covoiturage)\nPassagers | 1 | 2 | 3 | 4 | 5\nFréquence | {a} % | {b} % | {c} % | {d} % | {e} %\n[/cours]Une application de covoiturage a relevé le nombre de passagers dans les voitures. Calcule le nombre moyen de passagers par voiture.",
+   "enonce": "[cours]Passagers par voiture (covoiturage)\nPassagers | 1 | 2 | 3 | 4 | 5\nFréquence | {a} % | {b} % | {c} % | {d} % | {e} %\n[/cours]Une application de covoiturage a relevé le nombre de passagers dans les voitures. Calcule le nombre moyen de passagers par voiture. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "{(a+2*b+3*c+4*d+5*e)/100}",
    "tolerance": "",
    "unite": "",
@@ -342,7 +342,7 @@
   {
    "sousPartie": "Moyenne pondérée",
    "type": "completer",
-   "enonce": "Dans un club d’escalade, le groupe « loisirs » compte {a} grimpeurs, qui réussissent en moyenne {c} voies par séance. Le groupe « compétition » compte {b} grimpeurs, qui en réussissent en moyenne {d}. Calcule le nombre moyen de voies réussies par séance dans tout le club.",
+   "enonce": "Dans un club d’escalade, le groupe « loisirs » compte {a} grimpeurs, qui réussissent en moyenne {c} voies par séance. Le groupe « compétition » compte {b} grimpeurs, qui en réussissent en moyenne {d}. Calcule le nombre moyen de voies réussies par séance dans tout le club. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -438,7 +438,7 @@
   {
    "sousPartie": "Linéarité de la moyenne",
    "type": "completer",
-   "enonce": "Le prix moyen des plats d’un food-truck est de {m} €.",
+   "enonce": "Le prix moyen des plats d’un food-truck est de {m} €. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -454,7 +454,7 @@
   {
    "sousPartie": "Linéarité de la moyenne",
    "type": "nombre",
-   "enonce": "La température moyenne d’une ville en avril est de {w/10} °C. Pour convertir une température en degrés Fahrenheit, on utilise F = 1,8 × C + 32. Quelle est la température moyenne en °F ?",
+   "enonce": "La température moyenne d’une ville en avril est de {w/10} °C. Pour convertir une température en degrés Fahrenheit, on utilise F = 1,8 × C + 32. Quelle est la température moyenne en °F ? ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "{18*w/100+32}",
    "tolerance": "",
    "unite": "°F",
@@ -614,7 +614,7 @@
   {
    "sousPartie": "Médiane et quartiles",
    "type": "completer",
-   "enonce": "[cours]Temps de réaction (en centièmes de seconde) de 12 joueurs à un test en ligne\n{n} ; {b} ; {m} ; {d} ; {p} ; {g} ; {j} ; {f} ; {h} ; {c} ; {e} ; {a}\n[/cours]Détermine la médiane et les quartiles.",
+   "enonce": "[cours]Temps de réaction (en centièmes de seconde) de 12 joueurs à un test en ligne\n{n} ; {b} ; {m} ; {d} ; {p} ; {g} ; {j} ; {f} ; {h} ; {c} ; {e} ; {a}\n[/cours]Détermine la médiane et les quartiles. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -630,7 +630,7 @@
   {
    "sousPartie": "Médiane et quartiles",
    "type": "completer",
-   "enonce": "[cours]Livres empruntés au CDI en un mois\nLivres | 0 | 1 | 2 | 3 | 4 | 5\nEffectif | {a} | {b} | {c} | {d} | {e} | {f}\n[/cours]Complète la ligne des effectifs cumulés croissants (ECC), puis détermine la médiane et les quartiles.",
+   "enonce": "[cours]Livres empruntés au CDI en un mois\nLivres | 0 | 1 | 2 | 3 | 4 | 5\nEffectif | {a} | {b} | {c} | {d} | {e} | {f}\n[/cours]Complète la ligne des effectifs cumulés croissants (ECC), puis détermine la médiane et les quartiles. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -902,7 +902,7 @@
   {
    "sousPartie": "Étendue et écart interquartile",
    "type": "completer",
-   "enonce": "[cours]Masses (en kg) de 10 colis livrés dans la journée\n{a} ; {f} ; {e} ; {j} ; {d} ; {h} ; {g} ; {b} ; {c} ; {m}\n[/cours]Calcule l’étendue et l’écart interquartile.",
+   "enonce": "[cours]Masses (en kg) de 10 colis livrés dans la journée\n{a} ; {f} ; {e} ; {j} ; {d} ; {h} ; {g} ; {b} ; {c} ; {m}\n[/cours]Calcule l’étendue et l’écart interquartile. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -918,7 +918,7 @@
   {
    "sousPartie": "Étendue et écart interquartile",
    "type": "completer",
-   "enonce": "[cours]Messages vocaux reçus en une journée\nMessages | {a} | {b} | {c} | {d} | {e} | {f} | {g}\nEffectif | {h} | {j} | {m} | {n} | {p} | {q} | {r}\n[/cours]On a demandé à des adolescents combien de messages vocaux ils ont reçus hier. Calcule l’étendue et l’écart interquartile.",
+   "enonce": "[cours]Messages vocaux reçus en une journée\nMessages | {a} | {b} | {c} | {d} | {e} | {f} | {g}\nEffectif | {h} | {j} | {m} | {n} | {p} | {q} | {r}\n[/cours]On a demandé à des adolescents combien de messages vocaux ils ont reçus hier. Calcule l’étendue et l’écart interquartile. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1094,12 +1094,12 @@
   {
    "sousPartie": "Écart-type",
    "type": "completer",
-   "enonce": "Les pommes d’un verger ont une masse moyenne $\\overline{x}$ = {w} g, avec un écart-type σ = {z/10} g. Calcule les bornes de l’intervalle $[\\overline{x} − 2σ ; \\overline{x} + 2σ]$.",
+   "enonce": "Les pommes d’un verger ont une masse moyenne $\\overline{x}$ = {w} g, avec un écart-type σ = {z/10} g. Calcule les bornes de l’intervalle $[\\overline{x} − 2σ ; \\overline{x} + 2σ]$. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
    "choix": "Borne de gauche : $\\overline{x} − 2σ =$ [{w-2*z/10}] g\nBorne de droite : $\\overline{x} + 2σ =$ [{w+2*z/10}] g",
-   "correction": "2σ = 2 × {z/10}\n= {2*z/10} g.\n$\\overline{x} − 2σ$ = {w} − {2*z/10} = {w-2*z/10} g et $\\overline{x} + 2σ$ = {w} + {2*z/10} = {w+2*z/10} g.\nL’intervalle est [{w-2*z/10} ; {w+2*z/10}].",
+   "correction": "2σ = 2 × {z/10}\n2σ = {2*z/10} g.\n$\\overline{x} − 2σ$ = {w} − {2*z/10}\n$\\overline{x} − 2σ$ = {w-2*z/10} g\n$\\overline{x} + 2σ$ = {w} + {2*z/10}\n$\\overline{x} + 2σ$ = {w+2*z/10} g\nL’intervalle est [{w-2*z/10} ; {w+2*z/10}].",
    "image": "",
    "variables": "w=120..220 ; z=55..180",
    "figure": "",
@@ -1126,7 +1126,7 @@
   {
    "sousPartie": "Écart-type",
    "type": "completer",
-   "enonce": "Une série a pour moyenne $\\overline{x}$ = {m} et pour écart-type σ = {s}.",
+   "enonce": "Une série a pour moyenne $\\overline{x}$ = {m} et pour écart-type σ = {s}. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1286,12 +1286,12 @@
   {
    "sousPartie": "Regroupement par classes",
    "type": "nombre",
-   "enonce": "[cours]Masse des bagages en cabine d’un vol\nMasse (kg) | [4 ; 6[ | [6 ; 8[ | [8 ; 10[ | [10 ; 12[\nEffectif | {a} | {b} | {c} | {d}\n[/cours]Estime la masse moyenne d’un bagage, arrondie au dixième.",
+   "enonce": "[cours]Masse des bagages en cabine d’un vol\nMasse (kg) | [4 ; 6[ | [6 ; 8[ | [8 ; 10[ | [10 ; 12[\nEffectif | {a} | {b} | {c} | {d}\n[/cours]Estime la masse moyenne d’un bagage, arrondie au dixième. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "{m}",
    "tolerance": "0.05",
    "unite": "kg",
    "choix": "",
-   "correction": "Centres des classes : 5 ; 7 ; 9 ; 11.\nN = {a} + {b} + {c} + {d}\nN = {a+b+c+d}.\n$\\overline{x} ≈ \\dfrac{{a} \\times 5 + {b} \\times 7 + {c} \\times 9 + {d} \\times 11}{{a+b+c+d}} = \\dfrac{{5*a+7*b+9*c+11*d}}{{a+b+c+d}} ≈ {m}$ kg.",
+   "correction": "Centres des classes : 5 ; 7 ; 9 ; 11.\nN = {a} + {b} + {c} + {d}\nN = {a+b+c+d}.\n$\\overline{x} ≈ \\dfrac{{a} \\times 5 + {b} \\times 7 + {c} \\times 9 + {d} \\times 11}{{a+b+c+d}}$\n$\\overline{x} ≈ \\dfrac{{5*a+7*b+9*c+11*d}}{{a+b+c+d}}$\n$\\overline{x} ≈ {m}$\nLa masse moyenne d’un bagage est d’environ {m} kg.",
    "image": "",
    "variables": "k=0..5 ; a=((-13/120)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(3/8)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-7/12)*k*(k-1)*(k-3)*(k-4)*(k-5)+(3/4)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-13/24)*k*(k-1)*(k-2)*(k-3)*(k-5)+(1/12)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; b=((-1/20)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(1/12)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-5/4)*k*(k-1)*(k-3)*(k-4)*(k-5)+(5/4)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-7/24)*k*(k-1)*(k-2)*(k-3)*(k-5)+(7/60)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; c=((-7/60)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(5/12)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-5/12)*k*(k-1)*(k-3)*(k-4)*(k-5)+(5/6)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-11/24)*k*(k-1)*(k-2)*(k-3)*(k-5)+(13/120)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; d=((-1/60)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(1/2)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-3/4)*k*(k-1)*(k-3)*(k-4)*(k-5)+(7/6)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-1/6)*k*(k-1)*(k-2)*(k-3)*(k-5)+(1/20)*k*(k-1)*(k-2)*(k-3)*(k-4)) ; m=((-73/1200)*(k-1)*(k-2)*(k-3)*(k-4)*(k-5)+(17/48)*k*(k-2)*(k-3)*(k-4)*(k-5)+(-79/120)*k*(k-1)*(k-3)*(k-4)*(k-5)+(41/60)*k*(k-1)*(k-2)*(k-4)*(k-5)+(-73/240)*k*(k-1)*(k-2)*(k-3)*(k-5)+(77/1200)*k*(k-1)*(k-2)*(k-3)*(k-4))",
    "figure": "",
@@ -1334,7 +1334,7 @@
   {
    "sousPartie": "Regroupement par classes",
    "type": "completer",
-   "enonce": "[cours]Âge des visiteurs d’un parc de loisirs un samedi\nÂge (ans) | [0 ; 10[ | [10 ; 20[ | [20 ; 30[ | [30 ; 40[ | [40 ; 50[\nEffectif | {a} | {b} | {c} | {d} | {e}\n[/cours]Trouve la classe qui a le plus grand effectif, puis la classe médiane. Sont-elles les mêmes ?",
+   "enonce": "[cours]Âge des visiteurs d’un parc de loisirs un samedi\nÂge (ans) | [0 ; 10[ | [10 ; 20[ | [20 ; 30[ | [30 ; 40[ | [40 ; 50[\nEffectif | {a} | {b} | {c} | {d} | {e}\n[/cours]Trouve la classe qui a le plus grand effectif, puis la classe médiane. Sont-elles les mêmes ? ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1462,7 +1462,7 @@
   {
    "sousPartie": "Fréquence marginale",
    "type": "completer",
-   "enonce": "[cours]Salariés d’une entreprise\n | Voiture | Transports en commun | Vélo | Total\nTélétravail | {a} | {b} | {c} | {a+b+c}\nPas de télétravail | {d} | {e} | {f} | {d+e+f}\nTotal | {a+d} | {b+e} | {c+f} | {a+b+c+d+e+f}\n[/cours]On note T l’ensemble des salariés qui font du télétravail, et V l’ensemble de ceux qui viennent en voiture. Calcule les fréquences marginales en nombre décimal.",
+   "enonce": "[cours]Salariés d’une entreprise\n | Voiture | Transports en commun | Vélo | Total\nTélétravail | {a} | {b} | {c} | {a+b+c}\nPas de télétravail | {d} | {e} | {f} | {d+e+f}\nTotal | {a+d} | {b+e} | {c+f} | {a+b+c+d+e+f}\n[/cours]On note T l’ensemble des salariés qui font du télétravail, et V l’ensemble de ceux qui viennent en voiture. Calcule les fréquences marginales en nombre décimal. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1478,7 +1478,7 @@
   {
    "sousPartie": "Fréquence marginale",
    "type": "completer",
-   "enonce": "Pendant un match de handball, on interroge les spectateurs. On note A l’ensemble des abonnés du club et L l’ensemble des supporters de l’équipe locale. Il y a {a} abonnés, ce qui représente une fréquence f(A) = {p}. {g} spectateurs sont abonnés et supporters de l’équipe locale, et {h} spectateurs en tout soutiennent l’équipe locale.",
+   "enonce": "Pendant un match de handball, on interroge les spectateurs. On note A l’ensemble des abonnés du club et L l’ensemble des supporters de l’équipe locale. Il y a {a} abonnés, ce qui représente une fréquence f(A) = {p}. {g} spectateurs sont abonnés et supporters de l’équipe locale, et {h} spectateurs en tout soutiennent l’équipe locale. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1590,7 +1590,7 @@
   {
    "sousPartie": "Fréquence conditionnelle",
    "type": "completer",
-   "enonce": "[cours]Bénévoles d’un festival\n | Accueil | Buvette | Total\nMoins de 25 ans | {a} | {b} | {a+b}\n25 ans et plus | {c} | {d} | {c+d}\nTotal | {a+c} | {b+d} | {a+b+c+d}\n[/cours]On note J l’ensemble des bénévoles de moins de 25 ans et A l’ensemble des bénévoles à l’accueil. Calcule les fréquences conditionnelles, arrondies au centième.",
+   "enonce": "[cours]Bénévoles d’un festival\n | Accueil | Buvette | Total\nMoins de 25 ans | {a} | {b} | {a+b}\n25 ans et plus | {c} | {d} | {c+d}\nTotal | {a+c} | {b+d} | {a+b+c+d}\n[/cours]On note J l’ensemble des bénévoles de moins de 25 ans et A l’ensemble des bénévoles à l’accueil. Calcule les fréquences conditionnelles, arrondies au centième. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "0.01",
    "unite": "",
@@ -1606,7 +1606,7 @@
   {
    "sousPartie": "Fréquence conditionnelle",
    "type": "completer",
-   "enonce": "[cours]Joueurs d’un club d’échecs\n | Moins de 15 ans | 15 ans et plus | Total\nOnt gagné un tournoi | {a} | {c} | {a+c}\nN’ont jamais gagné | {b} | {d} | {b+d}\nTotal | {a+b} | {c+d} | {a+b+c+d}\n[/cours]Ali affirme : « Les moins de 15 ans gagnent [[forme 1]]moins[[forme 2]]plus[[/forme]] souvent, puisqu’ils sont [[forme 1]]moins[[forme 2]]plus[[/forme]] nombreux à avoir gagné un tournoi. » Compare les fréquences de gagnants dans chaque groupe d’âge.",
+   "enonce": "[cours]Joueurs d’un club d’échecs\n | Moins de 15 ans | 15 ans et plus | Total\nOnt gagné un tournoi | {a} | {c} | {a+c}\nN’ont jamais gagné | {b} | {d} | {b+d}\nTotal | {a+b} | {c+d} | {a+b+c+d}\n[/cours]Ali affirme : « Les moins de 15 ans gagnent [[forme 1]]moins[[forme 2]]plus[[/forme]] souvent, puisqu’ils sont [[forme 1]]moins[[forme 2]]plus[[/forme]] nombreux à avoir gagné un tournoi. » Compare les fréquences de gagnants dans chaque groupe d’âge. ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1638,7 +1638,7 @@
   {
    "sousPartie": "Fréquence conditionnelle",
    "type": "completer",
-   "enonce": "[cours]Habitants d’une région (fréquences)\n | Vélo (V) | Pas de vélo | Total\nVille (C) | {a} | {b} | {a+b}\nCampagne | {c} | {d} | {c+d}\nTotal | {a+c} | {b+d} | 1\n[/cours]Le tableau ne donne pas des effectifs mais des fréquences : par exemple, {a} est la fréquence des habitants qui vivent en ville ET utilisent le vélo. Calcule, arrondies au centième :",
+   "enonce": "[cours]Habitants d’une région (fréquences)\n | Vélo (V) | Pas de vélo | Total\nVille (C) | {a} | {b} | {a+b}\nCampagne | {c} | {d} | {c+d}\nTotal | {a+c} | {b+d} | 1\n[/cours]Le tableau ne donne pas des effectifs mais des fréquences : par exemple, {a} est la fréquence des habitants qui vivent en ville ET utilisent le vélo. Calcule, arrondies au centième : ✍ Sur ta feuille, rédige ta solution (formule, calcul, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "0.01",
    "unite": "",

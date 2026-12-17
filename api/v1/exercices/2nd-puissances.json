@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "Puissances",
- "maj": 1797266025,
+ "maj": 1797493716,
  "exercices": [
   {
    "sousPartie": "Utiliser les propriétés des puissances",
@@ -118,7 +118,7 @@
   {
    "sousPartie": "Utiliser les propriétés des puissances",
    "type": "completer",
-   "enonce": "Écris sous la forme d’une seule puissance.",
+   "enonce": "Écris sous la forme d’une seule puissance. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -134,7 +134,7 @@
   {
    "sousPartie": "Utiliser les propriétés des puissances",
    "type": "completer",
-   "enonce": "Écris sous la forme d’une seule puissance.",
+   "enonce": "Écris sous la forme d’une seule puissance. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -150,7 +150,7 @@
   {
    "sousPartie": "Utiliser les propriétés des puissances",
    "type": "completer",
-   "enonce": "Calcule. Attention à la place du signe moins !",
+   "enonce": "Calcule. Attention à la place du signe moins ! ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -166,7 +166,7 @@
   {
    "sousPartie": "Utiliser les propriétés des puissances",
    "type": "completer",
-   "enonce": "Écris chaque nombre sous la forme $a^n$ ou $-a^n$, avec $a$ entier positif. Choisis le signe, puis complète.",
+   "enonce": "Écris chaque nombre sous la forme $a^n$ ou $-a^n$, avec $a$ entier positif. Choisis le signe, puis complète. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -182,7 +182,7 @@
   {
    "sousPartie": "Utiliser les propriétés des puissances",
    "type": "completer",
-   "enonce": "Écris chaque nombre sous la forme $a^n$ ou $-a^n$, avec $a$ entier positif. Choisis le signe, puis complète.",
+   "enonce": "Écris chaque nombre sous la forme $a^n$ ou $-a^n$, avec $a$ entier positif. Choisis le signe, puis complète. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -198,7 +198,7 @@
   {
    "sousPartie": "Utiliser les propriétés des puissances",
    "type": "completer",
-   "enonce": "Calcule et écris sous la forme d’une fraction irréductible.",
+   "enonce": "Calcule et écris sous la forme d’une fraction irréductible. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -262,7 +262,7 @@
   {
    "sousPartie": "Simplifier une écriture avec des puissances",
    "type": "completer",
-   "enonce": "Décompose chaque nombre en produit de puissances de nombres premiers.",
+   "enonce": "Décompose chaque nombre en produit de puissances de nombres premiers. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -278,7 +278,7 @@
   {
    "sousPartie": "Simplifier une écriture avec des puissances",
    "type": "completer",
-   "enonce": "Écris sous la forme d’un produit de puissances.",
+   "enonce": "Écris sous la forme d’un produit de puissances. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -294,7 +294,7 @@
   {
    "sousPartie": "Simplifier une écriture avec des puissances",
    "type": "completer",
-   "enonce": "Écris sous la forme d’un produit de puissances.",
+   "enonce": "Écris sous la forme d’un produit de puissances. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -310,7 +310,7 @@
   {
    "sousPartie": "Simplifier une écriture avec des puissances",
    "type": "completer",
-   "enonce": "Écris sous la forme d’un produit de puissances.",
+   "enonce": "Écris sous la forme d’un produit de puissances. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -326,7 +326,7 @@
   {
    "sousPartie": "Simplifier une écriture avec des puissances",
    "type": "completer",
-   "enonce": "Décompose en puissances de nombres premiers, puis simplifie.",
+   "enonce": "Décompose en puissances de nombres premiers, puis simplifie. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -342,7 +342,7 @@
   {
    "sousPartie": "Simplifier une écriture avec des puissances",
    "type": "completer",
-   "enonce": "Décompose en puissances de nombres premiers, puis simplifie.",
+   "enonce": "Décompose en puissances de nombres premiers, puis simplifie. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -358,7 +358,7 @@
   {
    "sousPartie": "Simplifier une écriture avec des puissances",
    "type": "completer",
-   "enonce": "Décompose en puissances de nombres premiers, puis simplifie.",
+   "enonce": "Décompose en puissances de nombres premiers, puis simplifie. ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",

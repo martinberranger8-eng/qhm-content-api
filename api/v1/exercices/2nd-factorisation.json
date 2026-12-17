@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "Factorisation",
- "maj": 1797266025,
+ "maj": 1797493716,
  "exercices": [
   {
    "sousPartie": "Factoriser avec un facteur commun simple",
@@ -102,7 +102,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun simple",
    "type": "factoriser",
-   "enonce": "Factorise au maximum : ${a*b}x - {a*c}$",
+   "enonce": "Factorise au maximum : ${a*b}x - {a*c}$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "{a}({b}x - {c})",
    "tolerance": "",
    "unite": "",
@@ -118,7 +118,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun simple",
    "type": "factoriser",
-   "enonce": "Factorise : ${a}x^2 + {b}x$",
+   "enonce": "Factorise : ${a}x^2 + {b}x$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "x({a}x + {b})",
    "tolerance": "",
    "unite": "",
@@ -134,7 +134,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun simple",
    "type": "factoriser",
-   "enonce": "Factorise au maximum : ${g*a}x^3 - {g*b}x^2$ (Pour écrire x² ou x³, tape x^2 ou x^3.)",
+   "enonce": "Factorise au maximum : ${g*a}x^3 - {g*b}x^2$ (Pour écrire x² ou x³, tape x^2 ou x^3.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "{g}x^2({a}x - {b})",
    "tolerance": "",
    "unite": "",
@@ -150,7 +150,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun simple",
    "type": "completer",
-   "enonce": "Factorise au maximum en complétant. (Pour écrire x³, tape x^3.)",
+   "enonce": "Factorise au maximum en complétant. (Pour écrire x³, tape x^3.) ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -310,7 +310,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun complexe",
    "type": "factoriser",
-   "enonce": "Factorise : ${a}x(x + {b}) - {c}(x + {b})$",
+   "enonce": "Factorise : ${a}x(x + {b}) - {c}(x + {b})$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "(x + {b})({a}x - {c})",
    "tolerance": "",
    "unite": "",
@@ -326,7 +326,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun complexe",
    "type": "factoriser",
-   "enonce": "Factorise : $({a}x + {b})(x + {c}) - (x - {d})(x + {c})$",
+   "enonce": "Factorise : $({a}x + {b})(x + {c}) - (x - {d})(x + {c})$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "(x + {c})({a-1}x + {b+d})",
    "tolerance": "",
    "unite": "",
@@ -342,7 +342,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun complexe",
    "type": "factoriser",
-   "enonce": "Factorise au maximum : $(x + {a})(x - {b}) + ({c}x + {d})(x + {a})$",
+   "enonce": "Factorise au maximum : $(x + {a})(x - {b}) + ({c}x + {d})(x + {a})$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "{g}(x + {a})({s}x + {t})",
    "tolerance": "",
    "unite": "",
@@ -358,7 +358,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun complexe",
    "type": "factoriser",
-   "enonce": "Factorise au maximum : $({a}x - {b})^2 - {c}x({a}x - {b})$",
+   "enonce": "Factorise au maximum : $({a}x - {b})^2 - {c}x({a}x - {b})$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "{g}({a}x - {b})({s}x - {t})",
    "tolerance": "",
    "unite": "",
@@ -374,7 +374,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun complexe",
    "type": "factoriser",
-   "enonce": "Factorise : ${a} - x - ({a} - x)^2$",
+   "enonce": "Factorise : ${a} - x - ({a} - x)^2$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "({a} - x)(x - {a-1})",
    "tolerance": "",
    "unite": "",
@@ -390,7 +390,7 @@
   {
    "sousPartie": "Factoriser avec un facteur commun complexe",
    "type": "factoriser",
-   "enonce": "Factorise au maximum : ${m}(x + {a})^2 - (x - {b})(x + {a})$",
+   "enonce": "Factorise au maximum : ${m}(x + {a})^2 - (x - {b})(x + {a})$ ✍ Sur ta feuille, écris tous les calculs, une égalité par ligne, puis vérifie avec la correction.",
    "reponse": "{g}(x + {a})({s}x + {t})",
    "tolerance": "",
    "unite": "",

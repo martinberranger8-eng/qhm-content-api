@@ -1,7 +1,7 @@
 {
  "niveau": "2nd",
  "chapitre": "Équations - Révisions collège",
- "maj": 1797266025,
+ "maj": 1797493716,
  "exercices": [
   {
    "sousPartie": "Équations du premier degré",
@@ -278,7 +278,7 @@
   {
    "sousPartie": "Équations du premier degré",
    "type": "completer",
-   "enonce": "Résoudre chaque équation.",
+   "enonce": "Résoudre chaque équation. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -294,7 +294,7 @@
   {
    "sousPartie": "Équations du premier degré",
    "type": "completer",
-   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible.",
+   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -310,7 +310,7 @@
   {
    "sousPartie": "Équations du premier degré",
    "type": "completer",
-   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible.",
+   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -326,7 +326,7 @@
   {
    "sousPartie": "Équations du premier degré",
    "type": "completer",
-   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible.",
+   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -358,7 +358,7 @@
   {
    "sousPartie": "Équations du premier degré",
    "type": "completer",
-   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible.",
+   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -550,7 +550,7 @@
   {
    "sousPartie": "Équations produit nul",
    "type": "completer",
-   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande.",
+   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -566,7 +566,7 @@
   {
    "sousPartie": "Équations produit nul",
    "type": "completer",
-   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande.",
+   "enonce": "Résoudre chaque équation. Donner les solutions non entières sous forme de fraction irréductible. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -582,7 +582,7 @@
   {
    "sousPartie": "Équations produit nul",
    "type": "completer",
-   "enonce": "Résoudre chaque équation. Il faut d’abord tout mettre dans un membre et factoriser. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande.",
+   "enonce": "Résoudre chaque équation. Il faut d’abord tout mettre dans un membre et factoriser. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -758,7 +758,7 @@
   {
    "sousPartie": "Équations du type x² = a",
    "type": "completer",
-   "enonce": "Résoudre chaque équation. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande.",
+   "enonce": "Résoudre chaque équation. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -774,7 +774,7 @@
   {
    "sousPartie": "Équations du type x² = a",
    "type": "completer",
-   "enonce": "Résoudre chaque équation. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande.",
+   "enonce": "Résoudre chaque équation. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -806,7 +806,7 @@
   {
    "sousPartie": "Équations du type x² = a",
    "type": "completer",
-   "enonce": "Résoudre chaque équation en factorisant. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande.",
+   "enonce": "Résoudre chaque équation en factorisant. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -822,7 +822,7 @@
   {
    "sousPartie": "Équations du type x² = a",
    "type": "completer",
-   "enonce": "Résoudre chaque équation en factorisant. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande.",
+   "enonce": "Résoudre chaque équation en factorisant. Quand une équation a deux solutions, les écrire de la plus petite à la plus grande. ✍ Sur ta feuille, rédige la résolution (une étape par ligne avec ⟺, puis l’ensemble S des solutions), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1014,7 +1014,7 @@
   {
    "sousPartie": "Isoler une variable dans une formule",
    "type": "completer",
-   "enonce": "Isoler la lettre demandée.",
+   "enonce": "Isoler la lettre demandée. ✍ Sur ta feuille, rédige chaque étape avec ⟺, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1062,7 +1062,7 @@
   {
    "sousPartie": "Isoler une variable dans une formule",
    "type": "completer",
-   "enonce": "Isoler la lettre demandée.",
+   "enonce": "Isoler la lettre demandée. ✍ Sur ta feuille, rédige chaque étape avec ⟺, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1078,7 +1078,7 @@
   {
    "sousPartie": "Isoler une variable dans une formule",
    "type": "completer",
-   "enonce": "Isoler la lettre demandée, puis l’utiliser.",
+   "enonce": "Isoler la lettre demandée, puis l’utiliser. ✍ Sur ta feuille, rédige chaque étape avec ⟺, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1094,7 +1094,7 @@
   {
    "sousPartie": "Isoler une variable dans une formule",
    "type": "completer",
-   "enonce": "Isoler la lettre demandée. (Pour écrire √, utiliser le bouton √.)",
+   "enonce": "Isoler la lettre demandée. (Pour écrire √, utiliser le bouton √.) ✍ Sur ta feuille, rédige chaque étape avec ⟺, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1110,7 +1110,7 @@
   {
    "sousPartie": "Isoler une variable dans une formule",
    "type": "completer",
-   "enonce": "Isoler la lettre demandée, puis l’utiliser.",
+   "enonce": "Isoler la lettre demandée, puis l’utiliser. ✍ Sur ta feuille, rédige chaque étape avec ⟺, puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
@@ -1254,7 +1254,7 @@
   {
    "sousPartie": "Mettre un problème en équation",
    "type": "completer",
-   "enonce": "Je pense à un nombre. Je le multiplie par {a}, puis j’ajoute {b} : je trouve {c}. Quel est ce nombre ?",
+   "enonce": "Je pense à un nombre. Je le multiplie par {a}, puis j’ajoute {b} : je trouve {c}. Quel est ce nombre ? ✍ Sur ta feuille, rédige ta solution (inconnue, équation, résolution, phrase réponse), puis vérifie avec la correction.",
    "reponse": "",
    "tolerance": "",
    "unite": "",
