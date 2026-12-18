@@ -1,7 +1,7 @@
 {
-    "version": 1797573440,
+    "version": 1797606057,
     "videos": {
-        "maj": 1797573430,
+        "maj": 1797598816,
         "chapitres": [
             {
                 "niveau": "6e",
@@ -954,26 +954,25 @@
                         "videos": []
                     },
                     {
-                        "label": "Comparer des fractions de dénominateurs multiples",
+                        "label": "Simplifier une fraction",
                         "lien": "",
                         "videos": [
-                            "https://youtu.be/wst4XPg7e9k",
                             "https://youtu.be/Rt1Vby_jojU"
                         ]
                     },
                     {
-                        "label": "Comparer des fractions de dénominateurs non multiples",
+                        "label": "Réduire au même dénominateur",
+                        "lien": "",
+                        "videos": [
+                            "https://youtu.be/wst4XPg7e9k"
+                        ]
+                    },
+                    {
+                        "label": "Comparer et ranger des fractions",
                         "lien": "",
                         "videos": [
                             "https://youtu.be/qZ9FB9Jh1PM",
                             "https://youtu.be/9m_6UTRvUkE"
-                        ]
-                    },
-                    {
-                        "label": "Prendre la fraction d'un nombre",
-                        "lien": "",
-                        "videos": [
-                            "https://youtu.be/2bp2xIx_68w"
                         ]
                     },
                     {
@@ -986,26 +985,18 @@
                         ]
                     },
                     {
+                        "label": "Prendre la fraction d'un nombre",
+                        "lien": "",
+                        "videos": [
+                            "https://youtu.be/2bp2xIx_68w"
+                        ]
+                    },
+                    {
                         "label": "Résoudre des problèmes",
                         "lien": "",
                         "videos": [
                             "https://youtu.be/_rYEghAMVPg"
                         ]
-                    },
-                    {
-                        "label": "Questions flash du chapitre",
-                        "lien": "",
-                        "videos": []
-                    },
-                    {
-                        "label": "Réduire au même dénominateur",
-                        "lien": "",
-                        "videos": []
-                    },
-                    {
-                        "label": "Comparer et ranger des fractions",
-                        "lien": "",
-                        "videos": []
                     }
                 ]
             },
@@ -6074,11 +6065,11 @@
             "fichier": "5e-n4-fractions",
             "niveau": "5e",
             "chapitre": "N4. Fractions",
-            "maj": 1797573429,
-            "nb": 42,
-            "nbCours": 36,
-            "nbPaliers": 42,
-            "nbAides": 42,
+            "maj": 1797606056,
+            "nb": 57,
+            "nbCours": 33,
+            "nbPaliers": 57,
+            "nbAides": 57,
             "nbR": 0,
             "sousParties": [
                 {
@@ -6087,19 +6078,24 @@
                     "cours": 6
                 },
                 {
-                    "label": "Réduire au même dénominateur",
+                    "label": "Simplifier une fraction",
                     "nb": 3,
+                    "cours": 2
+                },
+                {
+                    "label": "Réduire au même dénominateur",
+                    "nb": 10,
                     "cours": 4
                 },
                 {
                     "label": "Comparer et ranger des fractions",
-                    "nb": 11,
-                    "cours": 8
+                    "nb": 15,
+                    "cours": 5
                 },
                 {
                     "label": "Additionner et soustraire des fractions",
-                    "nb": 8,
-                    "cours": 8
+                    "nb": 10,
+                    "cours": 6
                 },
                 {
                     "label": "Prendre la fraction d'un nombre",
@@ -6108,7 +6104,7 @@
                 },
                 {
                     "label": "Résoudre des problèmes",
-                    "nb": 7,
+                    "nb": 6,
                     "cours": 4
                 }
             ]
@@ -7144,7 +7140,7 @@
             "fichier": "6e-n5-fractions-comparaison-et-operations",
             "niveau": "6e",
             "chapitre": "N5. Fractions : comparaison et opérations",
-            "maj": 1797573429,
+            "maj": 1797600191,
             "nb": 46,
             "nbCours": 34,
             "nbPaliers": 46,
