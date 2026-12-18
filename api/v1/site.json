@@ -1,7 +1,7 @@
 {
-    "version": 1797518024,
+    "version": 1797573440,
     "videos": {
-        "maj": 1797516096,
+        "maj": 1797573430,
         "chapitres": [
             {
                 "niveau": "6e",
@@ -215,6 +215,21 @@
                     },
                     {
                         "label": "Appliquer un pourcentage",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Réduire au même dénominateur : dénominateurs multiples",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Réduire au même dénominateur : dénominateurs non multiples",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Comparer et ranger des fractions",
                         "lien": "",
                         "videos": []
                     }
@@ -979,6 +994,16 @@
                     },
                     {
                         "label": "Questions flash du chapitre",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Réduire au même dénominateur",
+                        "lien": "",
+                        "videos": []
+                    },
+                    {
+                        "label": "Comparer et ranger des fractions",
                         "lien": "",
                         "videos": []
                     }
@@ -5774,7 +5799,7 @@
             "fichier": "5e-mes-automatismes-de-5e",
             "niveau": "5e",
             "chapitre": "Mes automatismes de 5e",
-            "maj": 1796400922,
+            "maj": 1797573439,
             "nb": 655,
             "nbCours": 0,
             "nbPaliers": 655,
@@ -6049,27 +6074,32 @@
             "fichier": "5e-n4-fractions",
             "niveau": "5e",
             "chapitre": "N4. Fractions",
-            "maj": 1797266025,
-            "nb": 38,
-            "nbCours": 26,
-            "nbPaliers": 37,
-            "nbAides": 38,
+            "maj": 1797573429,
+            "nb": 42,
+            "nbCours": 36,
+            "nbPaliers": 42,
+            "nbAides": 42,
             "nbR": 0,
             "sousParties": [
                 {
                     "label": "Diviser par un nombre décimal",
-                    "nb": 6,
+                    "nb": 8,
+                    "cours": 6
+                },
+                {
+                    "label": "Réduire au même dénominateur",
+                    "nb": 3,
                     "cours": 4
                 },
                 {
-                    "label": "Comparer des fractions de dénominateurs multiples",
-                    "nb": 6,
-                    "cours": 4
+                    "label": "Comparer et ranger des fractions",
+                    "nb": 11,
+                    "cours": 8
                 },
                 {
-                    "label": "Comparer des fractions de dénominateurs non multiples",
-                    "nb": 6,
-                    "cours": 4
+                    "label": "Additionner et soustraire des fractions",
+                    "nb": 8,
+                    "cours": 8
                 },
                 {
                     "label": "Prendre la fraction d'un nombre",
@@ -6077,19 +6107,9 @@
                     "cours": 6
                 },
                 {
-                    "label": "Additionner et soustraire des fractions",
-                    "nb": 6,
-                    "cours": 4
-                },
-                {
                     "label": "Résoudre des problèmes",
-                    "nb": 8,
+                    "nb": 7,
                     "cours": 4
-                },
-                {
-                    "label": "Questions flash du chapitre",
-                    "nb": 1,
-                    "cours": 0
                 }
             ]
         },
@@ -6829,7 +6849,7 @@
             "fichier": "6e-mes-automatismes-de-6e",
             "niveau": "6e",
             "chapitre": "Mes automatismes de 6e",
-            "maj": 1796889349,
+            "maj": 1797573439,
             "nb": 478,
             "nbCours": 0,
             "nbPaliers": 478,
@@ -6990,11 +7010,11 @@
             "fichier": "6e-n2-fractions",
             "niveau": "6e",
             "chapitre": "N2. Fractions",
-            "maj": 1797266025,
-            "nb": 37,
+            "maj": 1797573429,
+            "nb": 43,
             "nbCours": 25,
-            "nbPaliers": 37,
-            "nbAides": 37,
+            "nbPaliers": 43,
+            "nbAides": 43,
             "nbR": 0,
             "sousParties": [
                 {
@@ -7019,7 +7039,7 @@
                 },
                 {
                     "label": "Établir des égalités de fractions",
-                    "nb": 5,
+                    "nb": 11,
                     "cours": 4
                 },
                 {
@@ -7124,32 +7144,32 @@
             "fichier": "6e-n5-fractions-comparaison-et-operations",
             "niveau": "6e",
             "chapitre": "N5. Fractions : comparaison et opérations",
-            "maj": 1797266025,
-            "nb": 42,
-            "nbCours": 22,
-            "nbPaliers": 42,
-            "nbAides": 42,
+            "maj": 1797573429,
+            "nb": 46,
+            "nbCours": 34,
+            "nbPaliers": 46,
+            "nbAides": 46,
             "nbR": 0,
             "sousParties": [
                 {
                     "label": "Comparer deux fractions",
                     "nb": 5,
-                    "cours": 2
+                    "cours": 6
                 },
                 {
-                    "label": "Réduire des fractions au même dénominateur",
+                    "label": "Réduire au même dénominateur : dénominateurs multiples",
+                    "nb": 4,
+                    "cours": 3
+                },
+                {
+                    "label": "Réduire au même dénominateur : dénominateurs non multiples",
                     "nb": 5,
-                    "cours": 2
+                    "cours": 3
                 },
                 {
-                    "label": "Comparer des fractions de dénominateurs multiples",
-                    "nb": 4,
-                    "cours": 2
-                },
-                {
-                    "label": "Comparer des fractions de dénominateurs non multiples",
-                    "nb": 4,
-                    "cours": 2
+                    "label": "Comparer et ranger des fractions",
+                    "nb": 8,
+                    "cours": 4
                 },
                 {
                     "label": "Résoudre des problèmes pour la comparaison",
@@ -7159,7 +7179,7 @@
                 {
                     "label": "Additionner et soustraire des fractions",
                     "nb": 5,
-                    "cours": 4
+                    "cours": 7
                 },
                 {
                     "label": "Résoudre des problèmes d'addition et de soustraction",
@@ -7169,7 +7189,7 @@
                 {
                     "label": "Multiplier une fraction par un nombre entier",
                     "nb": 5,
-                    "cours": 2
+                    "cours": 3
                 },
                 {
                     "label": "Appliquer un pourcentage",
