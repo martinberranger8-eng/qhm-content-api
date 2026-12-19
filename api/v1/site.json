@@ -1,7 +1,7 @@
 {
-    "version": 1797606057,
+    "version": 1797683648,
     "videos": {
-        "maj": 1797598816,
+        "maj": 1797683648,
         "chapitres": [
             {
                 "niveau": "6e",
@@ -2411,7 +2411,10 @@
                     {
                         "label": "Somme de vecteurs et relation de Chasles",
                         "lien": "",
-                        "videos": []
+                        "videos": [
+                            "https://youtu.be/d98yJDB0Tvk",
+                            "https://youtu.be/RwuaDFJcfCQ"
+                        ]
                     },
                     {
                         "label": "Produit d’un vecteur par un réel",
