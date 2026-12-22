@@ -1,7 +1,7 @@
 {
  "niveau": "5e",
  "chapitre": "Mes automatismes de 5e",
- "maj": 1797573439,
+ "maj": 1797960366,
  "exercices": [
   {
    "sousPartie": "N1. Opérations sur les nombres décimaux",
@@ -3072,7 +3072,7 @@
    "variables": "a=11..99 ; c=1..9 ; b=1..20 ; d=1..20 ; e=10..20 ; f=1..9 ; g=1..30",
    "figure": "",
    "palier": "2",
-   "aide": "Deux nombres négatifs sont rangés dans l’ordre contraire de leurs distances à 0 : le plus petit est celui qui est le plus loin de 0.\nExemple : −7 < −2.",
+   "aide": "Deux nombres négatifs sont rangés dans l’ordre contraire de leurs valeurs absolues : le plus petit est celui qui est le plus loin de 0.\nExemple : −7 < −2.",
    "ref": "ac33358d"
   },
   {
@@ -3088,7 +3088,7 @@
    "variables": "a=11..99 ; c=1..9 ; b=1..20 ; d=1..20 ; e=10..20 ; f=1..9 ; g=1..30",
    "figure": "",
    "palier": "2",
-   "aide": "Deux nombres négatifs sont rangés dans l’ordre contraire de leurs distances à 0 : le plus petit est celui qui est le plus loin de 0.\nExemple : −7 < −2.",
+   "aide": "Deux nombres négatifs sont rangés dans l’ordre contraire de leurs valeurs absolues : le plus petit est celui qui est le plus loin de 0.\nExemple : −7 < −2.",
    "ref": "ddc7c11e"
   },
   {
@@ -3104,7 +3104,7 @@
    "variables": "a=11..99 ; c=1..9 ; b=1..20 ; d=1..20 ; e=10..20 ; f=1..9 ; g=1..30",
    "figure": "",
    "palier": "2",
-   "aide": "Deux nombres négatifs sont rangés dans l’ordre contraire de leurs distances à 0 : le plus petit est celui qui est le plus loin de 0.\nExemple : −7 < −2.",
+   "aide": "Deux nombres négatifs sont rangés dans l’ordre contraire de leurs valeurs absolues : le plus petit est celui qui est le plus loin de 0.\nExemple : −7 < −2.",
    "ref": "734cadda"
   },
   {
@@ -3120,7 +3120,7 @@
    "variables": "a=11..99 ; c=1..9 ; b=1..20 ; d=1..20 ; e=10..20 ; f=1..9 ; g=1..30",
    "figure": "",
    "palier": "2",
-   "aide": "Deux nombres négatifs sont rangés dans l’ordre contraire de leurs distances à 0 : le plus petit est celui qui est le plus loin de 0.\nExemple : −7 < −2.",
+   "aide": "Deux nombres négatifs sont rangés dans l’ordre contraire de leurs valeurs absolues : le plus petit est celui qui est le plus loin de 0.\nExemple : −7 < −2.",
    "ref": "33c81665"
   },
   {
@@ -3147,12 +3147,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "−{a} est un nombre [positif ; *négatif].",
-   "correction": "Un nombre négatif s’écrit avec le signe −. L’opposé d’un nombre a la même distance à zéro et le signe contraire. 0 est à la fois positif et négatif.\n−{a} est un nombre négatif.",
+   "correction": "Un nombre négatif s’écrit avec le signe −. L’opposé d’un nombre a la même valeur absolue et le signe contraire. 0 est à la fois positif et négatif.\n−{a} est un nombre négatif.",
    "image": "",
    "variables": "a=2..99 ; b=2..99 ; c=11..99",
    "figure": "",
    "palier": "3",
-   "aide": "L’opposé d’un nombre a la même distance à zéro et le signe contraire.\nExemple : l’opposé de 37,25 est −37,25.",
+   "aide": "L’opposé d’un nombre a la même valeur absolue et le signe contraire.\nExemple : l’opposé de 37,25 est −37,25.",
    "ref": "432b77c4"
   },
   {
@@ -3163,12 +3163,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "L’opposé de −{b} est [{b}].",
-   "correction": "Un nombre négatif s’écrit avec le signe −. L’opposé d’un nombre a la même distance à zéro et le signe contraire. 0 est à la fois positif et négatif.\nL’opposé de −{b} est {b}.",
+   "correction": "Un nombre négatif s’écrit avec le signe −. L’opposé d’un nombre a la même valeur absolue et le signe contraire. 0 est à la fois positif et négatif.\nL’opposé de −{b} est {b}.",
    "image": "",
    "variables": "a=2..99 ; b=2..99 ; c=11..99",
    "figure": "",
    "palier": "3",
-   "aide": "L’opposé d’un nombre a la même distance à zéro et le signe contraire.\nExemple : l’opposé de 37,25 est −37,25.",
+   "aide": "L’opposé d’un nombre a la même valeur absolue et le signe contraire.\nExemple : l’opposé de 37,25 est −37,25.",
    "ref": "996f9505"
   },
   {
@@ -3179,12 +3179,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "L’opposé de {c/10} est [{-c/10}].",
-   "correction": "Un nombre négatif s’écrit avec le signe −. L’opposé d’un nombre a la même distance à zéro et le signe contraire. 0 est à la fois positif et négatif.\nL’opposé de {c/10} est {-c/10}.",
+   "correction": "Un nombre négatif s’écrit avec le signe −. L’opposé d’un nombre a la même valeur absolue et le signe contraire. 0 est à la fois positif et négatif.\nL’opposé de {c/10} est {-c/10}.",
    "image": "",
    "variables": "a=2..99 ; b=2..99 ; c=11..99",
    "figure": "",
    "palier": "3",
-   "aide": "L’opposé d’un nombre a la même distance à zéro et le signe contraire.\nExemple : l’opposé de 37,25 est −37,25.",
+   "aide": "L’opposé d’un nombre a la même valeur absolue et le signe contraire.\nExemple : l’opposé de 37,25 est −37,25.",
    "ref": "7299c695"
   },
   {
@@ -3195,12 +3195,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "0 est [positif et négatif à la fois ; *le seul nombre à la fois positif et négatif ; ni positif ni négatif].",
-   "correction": "Un nombre négatif s’écrit avec le signe −. L’opposé d’un nombre a la même distance à zéro et le signe contraire. 0 est à la fois positif et négatif.\n0 est le seul nombre à la fois positif et négatif.",
+   "correction": "Un nombre négatif s’écrit avec le signe −. L’opposé d’un nombre a la même valeur absolue et le signe contraire. 0 est à la fois positif et négatif.\n0 est le seul nombre à la fois positif et négatif.",
    "image": "",
    "variables": "a=2..99 ; b=2..99 ; c=11..99",
    "figure": "",
    "palier": "3",
-   "aide": "L’opposé d’un nombre a la même distance à zéro et le signe contraire.\nExemple : l’opposé de 37,25 est −37,25.",
+   "aide": "L’opposé d’un nombre a la même valeur absolue et le signe contraire.\nExemple : l’opposé de 37,25 est −37,25.",
    "ref": "5debbe2c"
   },
   {
@@ -3280,7 +3280,7 @@
    "variables": "a=1|3|5 ; b=1|3|5 ; c=2..3",
    "figure": "droite -4..4 pas=0,5 etiquettes=1",
    "palier": "3",
-   "aide": "Sur une droite graduée, les nombres positifs sont à droite de 0 et les nombres négatifs à gauche de 0 ; la distance à 0 se lit sans le signe.\nExemple : −2 est à 2 unités à gauche de 0.",
+   "aide": "Sur une droite graduée, les nombres positifs sont à droite de 0 et les nombres négatifs à gauche de 0 ; la valeur absolue se lit sans le signe.\nExemple : −2 est à 2 unités à gauche de 0.",
    "ref": "85d25309"
   },
   {
@@ -3403,12 +3403,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "(−{a}) + (−{b}) = [{-a-b}]",
-   "correction": "Deux nombres de même signe : on additionne les distances à zéro et on garde le signe.\n(−{a}) + (−{b}) = {-a-b}.",
+   "correction": "Deux nombres de même signe : on additionne les valeurs absolues et on garde le signe.\n(−{a}) + (−{b}) = {-a-b}.",
    "image": "",
    "variables": "a=2..15 ; b=2..15 ; c=2..15 ; d=2..15 ; e=11..49 ; f=11..49 ; g=12..40 ; h=12..40",
    "figure": "",
    "palier": "3",
-   "aide": "Même signe : on additionne les distances à zéro et on garde le signe.\nExemple : (−52) + (−67) = −119.",
+   "aide": "Même signe : on additionne les valeurs absolues et on garde le signe.\nExemple : (−52) + (−67) = −119.",
    "ref": "84dfc4a1"
   },
   {
@@ -3419,12 +3419,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "(+{c}) + (+{d}) = [{c+d}]",
-   "correction": "Deux nombres de même signe : on additionne les distances à zéro et on garde le signe.\n(+{c}) + (+{d}) = {c+d}.",
+   "correction": "Deux nombres de même signe : on additionne les valeurs absolues et on garde le signe.\n(+{c}) + (+{d}) = {c+d}.",
    "image": "",
    "variables": "a=2..15 ; b=2..15 ; c=2..15 ; d=2..15 ; e=11..49 ; f=11..49 ; g=12..40 ; h=12..40",
    "figure": "",
    "palier": "3",
-   "aide": "Même signe : on additionne les distances à zéro et on garde le signe.\nExemple : (−52) + (−67) = −119.",
+   "aide": "Même signe : on additionne les valeurs absolues et on garde le signe.\nExemple : (−52) + (−67) = −119.",
    "ref": "5b5dafc3"
   },
   {
@@ -3435,12 +3435,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "(−{e/10}) + (−{f/10}) = [{-(e+f)/10}]",
-   "correction": "Deux nombres de même signe : on additionne les distances à zéro et on garde le signe.\n(−{e/10}) + (−{f/10}) = {-(e+f)/10}.",
+   "correction": "Deux nombres de même signe : on additionne les valeurs absolues et on garde le signe.\n(−{e/10}) + (−{f/10}) = {-(e+f)/10}.",
    "image": "",
    "variables": "a=2..15 ; b=2..15 ; c=2..15 ; d=2..15 ; e=11..49 ; f=11..49 ; g=12..40 ; h=12..40",
    "figure": "",
    "palier": "3",
-   "aide": "Même signe : on additionne les distances à zéro et on garde le signe.\nExemple : (−52) + (−67) = −119.",
+   "aide": "Même signe : on additionne les valeurs absolues et on garde le signe.\nExemple : (−52) + (−67) = −119.",
    "ref": "d3a21d2f"
   },
   {
@@ -3451,12 +3451,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "(−{g}) + (−{h}) = [{-g-h}]",
-   "correction": "Deux nombres de même signe : on additionne les distances à zéro et on garde le signe.\n(−{g}) + (−{h}) = {-g-h}.",
+   "correction": "Deux nombres de même signe : on additionne les valeurs absolues et on garde le signe.\n(−{g}) + (−{h}) = {-g-h}.",
    "image": "",
    "variables": "a=2..15 ; b=2..15 ; c=2..15 ; d=2..15 ; e=11..49 ; f=11..49 ; g=12..40 ; h=12..40",
    "figure": "",
    "palier": "3",
-   "aide": "Même signe : on additionne les distances à zéro et on garde le signe.\nExemple : (−52) + (−67) = −119.",
+   "aide": "Même signe : on additionne les valeurs absolues et on garde le signe.\nExemple : (−52) + (−67) = −119.",
    "ref": "a49e6449"
   },
   {
@@ -3467,12 +3467,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "(+{a}) + (−{a+b}) = [{-b}]",
-   "correction": "Deux nombres de signes contraires : on soustrait les distances à zéro et on prend le signe du nombre le plus éloigné de zéro.\n(+{a}) + (−{a+b}) = {-b}.",
+   "correction": "Deux nombres de signes contraires : on soustrait les valeurs absolues et on prend le signe du nombre le plus éloigné de zéro.\n(+{a}) + (−{a+b}) = {-b}.",
    "image": "",
    "variables": "a=2..15 ; b=1..12 ; c=2..15 ; d=1..12 ; e=2..15 ; f=1..12 ; g=11..49 ; h=11..49",
    "figure": "",
    "palier": "3",
-   "aide": "Signes contraires : on soustrait les distances à zéro, signe du plus éloigné de zéro.\nExemple : (−56) + (+21) = −35.",
+   "aide": "Signes contraires : on soustrait les valeurs absolues, signe du plus éloigné de zéro.\nExemple : (−56) + (+21) = −35.",
    "ref": "9a48f88b"
   },
   {
@@ -3483,12 +3483,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "(−{c}) + (+{c+d}) = [{d}]",
-   "correction": "Deux nombres de signes contraires : on soustrait les distances à zéro et on prend le signe du nombre le plus éloigné de zéro.\n(−{c}) + (+{c+d}) = {d}.",
+   "correction": "Deux nombres de signes contraires : on soustrait les valeurs absolues et on prend le signe du nombre le plus éloigné de zéro.\n(−{c}) + (+{c+d}) = {d}.",
    "image": "",
    "variables": "a=2..15 ; b=1..12 ; c=2..15 ; d=1..12 ; e=2..15 ; f=1..12 ; g=11..49 ; h=11..49",
    "figure": "",
    "palier": "3",
-   "aide": "Signes contraires : on soustrait les distances à zéro, signe du plus éloigné de zéro.\nExemple : (−56) + (+21) = −35.",
+   "aide": "Signes contraires : on soustrait les valeurs absolues, signe du plus éloigné de zéro.\nExemple : (−56) + (+21) = −35.",
    "ref": "bb423a40"
   },
   {
@@ -3499,12 +3499,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "(−{e+f}) + (+{e}) = [{-f}]",
-   "correction": "Deux nombres de signes contraires : on soustrait les distances à zéro et on prend le signe du nombre le plus éloigné de zéro.\n(−{e+f}) + (+{e}) = {-f}.",
+   "correction": "Deux nombres de signes contraires : on soustrait les valeurs absolues et on prend le signe du nombre le plus éloigné de zéro.\n(−{e+f}) + (+{e}) = {-f}.",
    "image": "",
    "variables": "a=2..15 ; b=1..12 ; c=2..15 ; d=1..12 ; e=2..15 ; f=1..12 ; g=11..49 ; h=11..49",
    "figure": "",
    "palier": "3",
-   "aide": "Signes contraires : on soustrait les distances à zéro, signe du plus éloigné de zéro.\nExemple : (−56) + (+21) = −35.",
+   "aide": "Signes contraires : on soustrait les valeurs absolues, signe du plus éloigné de zéro.\nExemple : (−56) + (+21) = −35.",
    "ref": "c77743b3"
   },
   {
@@ -3515,12 +3515,12 @@
    "tolerance": "",
    "unite": "",
    "choix": "(+{g/10+h/10}) + (−{g/10}) = [{h/10}]",
-   "correction": "Deux nombres de signes contraires : on soustrait les distances à zéro et on prend le signe du nombre le plus éloigné de zéro.\n(+{g/10+h/10}) + (−{g/10}) = {h/10}.",
+   "correction": "Deux nombres de signes contraires : on soustrait les valeurs absolues et on prend le signe du nombre le plus éloigné de zéro.\n(+{g/10+h/10}) + (−{g/10}) = {h/10}.",
    "image": "",
    "variables": "a=2..15 ; b=1..12 ; c=2..15 ; d=1..12 ; e=2..15 ; f=1..12 ; g=11..49 ; h=11..49",
    "figure": "",
    "palier": "3",
-   "aide": "Signes contraires : on soustrait les distances à zéro, signe du plus éloigné de zéro.\nExemple : (−56) + (+21) = −35.",
+   "aide": "Signes contraires : on soustrait les valeurs absolues, signe du plus éloigné de zéro.\nExemple : (−56) + (+21) = −35.",
    "ref": "e3402fbd"
   },
   {

@@ -1,5 +1,5 @@
 {
-    "version": 1797866179,
+    "version": 1797960366,
     "videos": {
         "maj": 1797852926,
         "chapitres": [
@@ -5794,7 +5794,7 @@
             "fichier": "5e-mes-automatismes-de-5e",
             "niveau": "5e",
             "chapitre": "Mes automatismes de 5e",
-            "maj": 1797573439,
+            "maj": 1797960366,
             "nb": 655,
             "nbCours": 0,
             "nbPaliers": 655,
@@ -5968,7 +5968,7 @@
             "fichier": "5e-n2-nombres-relatifs",
             "niveau": "5e",
             "chapitre": "N2. Nombres relatifs",
-            "maj": 1797266025,
+            "maj": 1797960366,
             "nb": 37,
             "nbCours": 32,
             "nbPaliers": 33,
@@ -6016,7 +6016,7 @@
             "fichier": "5e-n3-operations-sur-les-nombres-relatifs",
             "niveau": "5e",
             "chapitre": "N3. Opérations sur les nombres relatifs",
-            "maj": 1797266025,
+            "maj": 1797960366,
             "nb": 45,
             "nbCours": 30,
             "nbPaliers": 40,
